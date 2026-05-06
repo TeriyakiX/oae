@@ -1,0 +1,90 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --navy: #0F2140;
+    --navy-2: #162B52;
+    --navy-3: #1E3A6E;
+    --teal: #1D9E75;
+    --teal-light: #5DCAA5;
+    --teal-dim: #0F6E56;
+    --gold: #C9A84C;
+    --gold-l: #E8C96A;
+    --sand: #F5F0E8;
+    --sand-2: #EDE6D8;
+    --sand-3: #DDD5C3;
+    --cream: #FDFAF5;
+    --red: #DC3545;
+    --red-d: #a82030;
+    --text: #0F2140;
+    --text-muted: #4A5568;
+    --text-dim: #8899AA;
+    --border: rgba(15, 33, 64, 0.1);
+    --border-teal: rgba(29, 158, 117, 0.35);
+    --border2: rgba(15, 33, 64, 0.18);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Дополнительные глобальные стили */
+.section-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 0.9rem;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 1.4rem;
+    color: var(--navy);
+}
+
+.section-title em {
+    font-style: italic;
+    color: var(--teal);
+}
+
+.section-desc {
+    color: var(--text-muted);
+    max-width: 560px;
+    line-height: 1.9;
+    font-size: 0.95rem;
+}
+
+.divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border-teal), transparent);
+}

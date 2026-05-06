@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Админ — Гид агентств в ОАЭ</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0F2140;--navy2:#162B52;--navy3:#1E3A6E;
+  --teal:#1D9E75;--teal-l:#5DCAA5;--teal-d:#0F6E56;
+  --gold:#C9A84C;--gold-l:#E8C96A;
+  --sand:#F5F0E8;--sand2:#EDE6D8;--sand3:#DDD5C3;--cream:#FDFAF5;
+  --red:#DC3545;--red-d:#a82030;
+  --text:#0F2140;--muted:#4A5568;--dim:#8899AA;
+  --border:rgba(15,33,64,0.1);--border2:rgba(15,33,64,0.18);
+  --sidebar-w:220px;
+}
+body{background:var(--sand);color:var(--text);font-family:'Outfit',sans-serif;font-weight:300;min-height:100vh;display:flex;flex-direction:column}
+
+/* TOPBAR */
+.topbar{background:var(--navy);height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;position:sticky;top:0;z-index:200;border-bottom:1px solid rgba(255,255,255,0.07);flex-shrink:0}
+.t-logo{font-family:'Playfair Display',serif;font-size:1rem;color:var(--teal-l);text-decoration:none}
+.t-logo span{color:rgba(245,240,232,0.4);font-size:0.72rem;margin-left:0.7rem;letter-spacing:0.1em;text-transform:uppercase}
+.t-right{display:flex;align-items:center;gap:0.6rem}
+.btn-top-site{display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;background:var(--teal);color:#fff;border:none;border-radius:3px;font-size:0.75rem;font-family:'Outfit',sans-serif;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:background 0.2s}
+.btn-top-site:hover{background:var(--teal-d)}
+.btn-top-export{display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;background:transparent;color:rgba(245,240,232,0.6);border:1px solid rgba(255,255,255,0.15);border-radius:3px;font-size:0.75rem;font-family:'Outfit',sans-serif;cursor:pointer;transition:background 0.2s}
+.btn-top-export:hover{background:rgba(255,255,255,0.07)}
+
+/* LAYOUT */
+.layout{display:flex;flex:1;min-height:0}
+
+/* SIDEBAR */
+.sidebar{width:var(--sidebar-w);background:var(--navy2);flex-shrink:0;overflow-y:auto;padding:1.2rem 0}
+.sb-section{font-size:0.6rem;letter-spacing:0.24em;text-transform:uppercase;color:rgba(245,240,232,0.25);padding:0.9rem 1.2rem 0.4rem}
+.sb-item{display:flex;align-items:center;gap:0.65rem;padding:0.6rem 1.2rem;font-size:0.8rem;color:rgba(245,240,232,0.5);cursor:pointer;border-left:2px solid transparent;transition:all 0.2s;user-select:none}
+.sb-item:hover{background:rgba(255,255,255,0.04);color:rgba(245,240,232,0.8)}
+.sb-item.active{background:rgba(29,158,117,0.1);color:var(--teal-l);border-left-color:var(--teal)}
+.sb-icon{font-size:0.85rem;opacity:0.7;width:16px;text-align:center}
+.sb-badge{margin-left:auto;background:var(--gold);color:#0F2140;font-size:0.58rem;padding:1px 6px;border-radius:10px;font-weight:500}
+
+/* MAIN */
+.main{flex:1;overflow-y:auto;padding:1.8rem}
+.page{display:none}
+.page.active{display:block}
+
+/* PAGE HEADER */
+.ph{margin-bottom:1.8rem}
+.ph h1{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:400;color:var(--navy)}
+.ph p{font-size:0.83rem;color:var(--muted);margin-top:0.25rem}
+
+/* STATS ROW */
+.stats-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:1rem;margin-bottom:1.8rem}
+.stat-card{background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:1.1rem 1.3rem;transition:box-shadow 0.2s;cursor:default}
+.stat-card:hover{box-shadow:0 4px 16px rgba(15,33,64,0.08)}
+.stat-val{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:400;color:var(--navy);line-height:1}
+.stat-val.teal{color:var(--teal)}
+.stat-val.gold{color:var(--gold)}
+.stat-label{font-size:0.66rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--dim);margin-top:0.3rem}
+.stat-sub{font-size:0.72rem;color:var(--teal);margin-top:0.15rem}
+
+/* CARD */
+.card{background:var(--cream);border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-bottom:1.5rem}
+.card-header{display:flex;align-items:center;justify-content:space-between;padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);flex-wrap:wrap;gap:0.6rem}
+.card-title{font-size:0.82rem;font-weight:500;color:var(--navy)}
+.card-actions{display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;font-size:0.8rem}
+th{text-align:left;padding:0.65rem 1rem;font-size:0.63rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--dim);background:var(--sand);font-weight:500;border-bottom:1px solid var(--border)}
+td{padding:0.8rem 1rem;border-bottom:1px solid var(--border);color:var(--muted);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(245,240,232,0.6)}
+.td-name{font-family:'Playfair Display',serif;font-size:0.9rem;color:var(--navy)}
+.td-sm{font-size:0.75rem}
+
+/* BADGES */
+.badge{display:inline-block;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.2rem 0.6rem;border-radius:2px;font-weight:500}
+.badge-green{background:rgba(29,158,117,0.1);color:var(--teal-d)}
+.badge-navy{background:rgba(15,33,64,0.1);color:var(--navy)}
+.badge-sand{background:var(--sand3);color:var(--muted)}
+.badge-gold{background:linear-gradient(135deg,var(--gold),var(--gold-l));color:#0F2140}
+.badge-red{background:rgba(220,53,69,0.1);color:var(--red)}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.55}}
+.badge-pulse{animation:pulse 1.8s infinite}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:0.35rem;padding:0.42rem 0.9rem;border-radius:3px;font-size:0.73rem;font-family:'Outfit',sans-serif;font-weight:500;cursor:pointer;border:none;transition:all 0.2s;letter-spacing:0.04em;text-decoration:none}
+.btn-teal{background:var(--teal);color:#fff}.btn-teal:hover{background:var(--teal-d)}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy3)}
+.btn-outline{background:transparent;color:var(--muted);border:1px solid var(--border2)}.btn-outline:hover{background:var(--sand)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-sm{padding:0.28rem 0.65rem;font-size:0.68rem}
+.btn-icon{padding:0.28rem 0.5rem;font-size:0.8rem}
+
+/* SEARCH */
+.search-wrap{position:relative}
+.search-input{padding:0.42rem 0.85rem 0.42rem 2rem;border:1px solid var(--border);border-radius:3px;font-size:0.78rem;font-family:'Outfit',sans-serif;color:var(--text);background:var(--sand);outline:none;width:200px;transition:border-color 0.2s}
+.search-input:focus{border-color:var(--teal);background:var(--cream)}
+.search-icon{position:absolute;left:0.6rem;top:50%;transform:translateY(-50%);color:var(--dim);font-size:0.78rem;pointer-events:none}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(15,33,64,0.5);z-index:500;display:none;align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(4px)}
+.modal-overlay.open{display:flex}
+.modal{background:var(--cream);border-radius:6px;width:100%;max-width:540px;max-height:88vh;overflow-y:auto;box-shadow:0 20px 60px rgba(15,33,64,0.25)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:1.2rem 1.5rem;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--cream);z-index:1}
+.modal-head h2{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:400;color:var(--navy)}
+.modal-close{background:none;border:none;font-size:1.2rem;color:var(--dim);cursor:pointer;padding:0.2rem}.modal-close:hover{color:var(--red)}
+.modal-body{padding:1.4rem 1.5rem;display:flex;flex-direction:column;gap:0.9rem}
+.modal-foot{padding:0.9rem 1.5rem;border-top:1px solid var(--border);display:flex;justify-content:flex-end;gap:0.6rem;position:sticky;bottom:0;background:var(--cream)}
+
+/* FORM */
+.fg{display:flex;flex-direction:column;gap:0.35rem}
+.fg-row{display:grid;grid-template-columns:1fr 1fr;gap:0.8rem}
+label{font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--dim);font-weight:500}
+input,select,textarea{padding:0.58rem 0.85rem;border:1px solid var(--border);border-radius:3px;font-size:0.83rem;font-family:'Outfit',sans-serif;color:var(--text);background:var(--sand);outline:none;width:100%;transition:border-color 0.2s}
+input:focus,select:focus,textarea:focus{border-color:var(--teal);background:var(--cream)}
+textarea{resize:vertical;min-height:75px}
+select{appearance:none;cursor:pointer}
+
+/* TOAST */
+.toast{position:fixed;bottom:1.5rem;right:1.5rem;z-index:999;background:var(--navy);color:var(--teal-l);padding:0.75rem 1.3rem;border-radius:4px;font-size:0.8rem;border-left:3px solid var(--teal);opacity:0;transform:translateY(8px);transition:all 0.3s;pointer-events:none;max-width:300px}
+.toast.show{opacity:1;transform:translateY(0)}
+
+/* ACTIVITY */
+.activity-item{display:flex;gap:0.8rem;padding:0.7rem 0;border-bottom:1px solid var(--border)}
+.activity-item:last-child{border-bottom:none}
+.act-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:5px}
+.act-dot.teal{background:var(--teal)}.act-dot.gold{background:var(--gold)}.act-dot.red{background:var(--red)}
+.act-text{font-size:0.8rem;color:var(--muted);line-height:1.5}
+.act-text strong{color:var(--navy);font-weight:500}
+.act-time{font-size:0.7rem;color:var(--dim);margin-top:2px}
+
+/* SEO BAR */
+.seo-bar{height:6px;background:var(--sand3);border-radius:3px;overflow:hidden;margin-top:4px}
+.seo-fill{height:100%;border-radius:3px;transition:width 0.6s}
+
+/* SETTINGS */
+.s-section{background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:1.4rem;margin-bottom:1.2rem}
+.s-section h3{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:1.1rem;padding-bottom:0.6rem;border-bottom:1px solid var(--border)}
+
+/* TWO COL */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+
+/* EMPTY */
+.empty{text-align:center;padding:2.5rem;color:var(--dim);font-size:0.85rem}
+.empty-icon{font-size:2rem;margin-bottom:0.7rem;opacity:0.35;display:block}
+
+/* LEAD DOT */
+.ldot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.ldot-new{background:var(--gold);animation:pulse 1.5s infinite}
+.ldot-progress{background:var(--teal)}
+.ldot-done{background:var(--dim)}
+
+@media(max-width:780px){.two-col{grid-template-columns:1fr}.fg-row{grid-template-columns:1fr}.sidebar{display:none}.stats-row{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <a class="t-logo" href="#">Гид агентств в ОАЭ <span>Admin</span></a>
+  <div class="t-right">
+    <button class="btn-top-export" onclick="exportAll()">⬇ Экспорт</button>
+    <a href="dubai-realty.html" target="_blank" class="btn-top-site">↗ Открыть сайт</a>
+  </div>
+</div>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+<nav class="sidebar">
+  <div class="sb-section">Главное</div>
+  <div class="sb-item active" onclick="goPage('dashboard',this)"><span class="sb-icon">▦</span> Дашборд</div>
+  <div class="sb-item" onclick="goPage('leads',this)"><span class="sb-icon">📋</span> Заявки <span class="sb-badge" id="leads-badge">0</span></div>
+  <div class="sb-section">Контент</div>
+  <div class="sb-item" onclick="goPage('agencies',this)"><span class="sb-icon">🏢</span> Агентства</div>
+  <div class="sb-item" onclick="goPage('articles',this)"><span class="sb-icon">📄</span> Статьи</div>
+  <div class="sb-section">Настройки</div>
+  <div class="sb-item" onclick="goPage('settings',this)"><span class="sb-icon">⚙</span> Сайт</div>
+  <div class="sb-item" onclick="goPage('seo',this)"><span class="sb-icon">🔍</span> SEO</div>
+  <div class="sb-item" onclick="goPage('data',this)"><span class="sb-icon">💾</span> Данные</div>
+</nav>
+
+<!-- MAIN -->
+<main class="main">
+
+<!-- ══ DASHBOARD ══ -->
+<div class="page active" id="page-dashboard">
+  <div class="ph"><h1>Дашборд</h1><p>Обзор состояния сайта</p></div>
+  <div class="stats-row" id="dash-stats"></div>
+  <div class="two-col">
+    <div class="card">
+      <div class="card-header"><span class="card-title">Последние заявки</span><button class="btn btn-outline btn-sm" onclick="goPage('leads',null)">Все →</button></div>
+      <table><thead><tr><th>Имя</th><th>Телефон</th><th>Дата</th><th>Статус</th></tr></thead><tbody id="dash-leads"></tbody></table>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-title">Активность</span></div>
+      <div style="padding:0.3rem 1rem" id="dash-activity"></div>
+    </div>
+  </div>
+  <div class="two-col">
+    <div class="card">
+      <div class="card-header"><span class="card-title">Топ агентств</span></div>
+      <table><thead><tr><th>#</th><th>Агентство</th><th>Google ★</th><th>Статус</th></tr></thead><tbody id="dash-agencies"></tbody></table>
+    </div>
+    <div class="card">
+      <div class="card-header"><span class="card-title">SEO-оценка</span></div>
+      <div style="padding:1rem" id="dash-seo"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ LEADS ══ -->
+<div class="page" id="page-leads">
+  <div class="ph"><h1>Заявки</h1><p>Входящие заявки с форм сайта</p></div>
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title" id="leads-count">Заявок: 0</span>
+      <div class="card-actions">
+        <select id="leads-filter" onchange="renderLeads()" style="width:130px;padding:0.38rem 0.7rem;font-size:0.75rem">
+          <option value="all">Все статусы</option>
+          <option value="new">Новые</option>
+          <option value="progress">В работе</option>
+          <option value="done">Закрыты</option>
+        </select>
+        <button class="btn btn-outline btn-sm" onclick="clearDoneLeads()">Удалить закрытые</button>
+        <button class="btn btn-teal btn-sm" onclick="addTestLead()">+ Тест-заявка</button>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th>Статус</th><th>Имя</th><th>Телефон</th><th>Источник</th><th>Дата</th><th>Действия</th></tr></thead>
+      <tbody id="leads-tbody"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ══ AGENCIES ══ -->
+<div class="page" id="page-agencies">
+  <div class="ph"><h1>Агентства</h1><p>Управление рейтингом, карточками и данными</p></div>
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title" id="agencies-count"></span>
+      <div class="card-actions">
+        <div class="search-wrap"><span class="search-icon">🔍</span><input class="search-input" placeholder="Поиск..." oninput="filterAgencies(this.value)" id="agency-search"></div>
+        <select id="agency-sf" onchange="filterAgencies(document.getElementById('agency-search').value)" style="width:130px;padding:0.38rem 0.7rem;font-size:0.75rem">
+          <option value="all">Все статусы</option>
+          <option value="recommended">★ Рекомендуем</option>
+          <option value="good">Надёжный</option>
+          <option value="note">На заметку</option>
+        </select>
+        <button class="btn btn-teal btn-sm" onclick="openAgencyModal()">+ Добавить</button>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th>№</th><th>Агентство</th><th>Тэглайн</th><th>Статус</th><th>Google</th><th>Оценка</th><th>Действия</th></tr></thead>
+      <tbody id="agencies-tbody"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ══ ARTICLES ══ -->
+<div class="page" id="page-articles">
+  <div class="ph"><h1>Статьи</h1><p>Управление экспертными материалами</p></div>
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title" id="articles-count"></span>
+      <div class="card-actions">
+        <select id="article-tf" onchange="renderArticles()" style="width:140px;padding:0.38rem 0.7rem;font-size:0.75rem">
+          <option value="all">Все теги</option>
+          <option>Рекомендации</option><option>Сравнение</option><option>Рынок</option>
+          <option>Инвесторам</option><option>Районы</option><option>Новостройки</option>
+        </select>
+        <button class="btn btn-teal btn-sm" onclick="openArticleModal()">+ Добавить</button>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th>Заголовок</th><th>Тег</th><th>Тип</th><th>Анонс</th><th>Действия</th></tr></thead>
+      <tbody id="articles-tbody"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ══ SETTINGS ══ -->
+<div class="page" id="page-settings">
+  <div class="ph"><h1>Настройки сайта</h1><p>Основная информация и Hero-блок</p></div>
+  <div class="s-section">
+    <h3>Основная информация</h3>
+    <div style="display:flex;flex-direction:column;gap:0.9rem">
+      <div class="fg-row">
+        <div class="fg"><label>Название сайта</label><input id="s-name" value="Гид агентств в ОАЭ"></div>
+        <div class="fg"><label>Год рейтинга</label><input id="s-year" value="2026"></div>
+      </div>
+      <div class="fg"><label>Описание Hero</label><textarea id="s-desc">Полное руководство по ведущим агентствам недвижимости Дубая: рейтинги, отзывы, рекомендации и советы для покупателей и инвесторов.</textarea></div>
+    </div>
+  </div>
+  <div class="s-section">
+    <h3>Статистика и кнопки в Hero</h3>
+    <div class="fg-row" style="margin-bottom:0.8rem">
+      <div class="fg"><label>Счётчик агентств</label><input id="s-stat1" value="50+"></div>
+      <div class="fg"><label>Счётчик статей</label><input id="s-stat2" value="12+"></div>
+    </div>
+    <div class="fg-row">
+      <div class="fg"><label>Кнопка 1 (зелёная)</label><input id="s-btn1" value="Смотреть рейтинг агентств"></div>
+      <div class="fg"><label>Кнопка 2 (золотая)</label><input id="s-btn2" value="Подобрать агентство"></div>
+    </div>
+  </div>
+  <div class="s-section">
+    <h3>Контакты</h3>
+    <div class="fg-row">
+      <div class="fg"><label>Email для заявок</label><input id="s-email" placeholder="admin@yoursite.com"></div>
+      <div class="fg"><label>WhatsApp</label><input id="s-wa" placeholder="+971 50 000 0000"></div>
+    </div>
+  </div>
+  <button class="btn btn-teal" onclick="saveSettings()">💾 Сохранить настройки</button>
+</div>
+
+<!-- ══ SEO ══ -->
+<div class="page" id="page-seo">
+  <div class="ph"><h1>SEO</h1><p>Метатеги и оптимизация поиска</p></div>
+  <div class="s-section">
+    <h3>Главная страница</h3>
+    <div style="display:flex;flex-direction:column;gap:0.9rem">
+      <div class="fg"><label>Title (≤60 символов)</label><input id="seo-title" value="Гид агентств в ОАЭ — лучшие агентства недвижимости Дубая 2026" oninput="calcSeo()"></div>
+      <div class="fg"><label>Meta Description (≤160 символов)</label><textarea id="seo-desc" oninput="calcSeo()" style="min-height:60px">Рейтинг лучших агентств недвижимости Дубая 2026. Отзывы, сравнение, рекомендации. DDA Real Estate, Emaar, Betterhomes и другие.</textarea></div>
+      <div class="fg"><label>Keywords</label><input id="seo-keys" value="агентства недвижимости Дубай, купить квартиру Дубай, DDA Real Estate, Emaar, инвестиции ОАЭ"></div>
+    </div>
+    <div style="margin-top:1rem;padding:1rem;background:var(--sand);border-radius:4px" id="seo-score-wrap"></div>
+  </div>
+  <div class="s-section">
+    <h3>Open Graph (соцсети)</h3>
+    <div style="display:flex;flex-direction:column;gap:0.9rem">
+      <div class="fg"><label>OG Title</label><input id="og-title" value="Гид агентств в ОАЭ — рейтинг 2026"></div>
+      <div class="fg"><label>OG Description</label><textarea id="og-desc" style="min-height:55px">Лучшие агентства недвижимости Дубая. Честный рейтинг, сравнение, рекомендации для инвесторов из России и СНГ.</textarea></div>
+    </div>
+  </div>
+  <button class="btn btn-teal" onclick="saveSeo()">💾 Сохранить SEO</button>
+</div>
+
+<!-- ══ DATA ══ -->
+<div class="page" id="page-data">
+  <div class="ph"><h1>Управление данными</h1><p>Экспорт, импорт и сброс</p></div>
+  <div class="s-section">
+    <h3>Экспорт</h3>
+    <p style="font-size:0.83rem;color:var(--muted);margin-bottom:1rem;line-height:1.7">Скачайте все данные сайта в JSON-файл для резервной копии.</p>
+    <div style="display:flex;gap:0.7rem;flex-wrap:wrap">
+      <button class="btn btn-navy" onclick="exportAll()">⬇ Экспорт JSON</button>
+      <button class="btn btn-outline" onclick="exportLeads()">⬇ Заявки CSV</button>
+    </div>
+  </div>
+  <div class="s-section">
+    <h3>Импорт</h3>
+    <p style="font-size:0.83rem;color:var(--muted);margin-bottom:1rem;line-height:1.7">Загрузите ранее сохранённый JSON-файл.</p>
+    <label class="btn btn-outline" style="cursor:pointer">⬆ Импорт JSON<input type="file" accept=".json" style="display:none" onchange="importData(event)"></label>
+  </div>
+  <div class="s-section" style="border-color:rgba(220,53,69,0.2)">
+    <h3 style="color:var(--red)">Полный сброс</h3>
+    <p style="font-size:0.83rem;color:var(--muted);margin-bottom:1rem;line-height:1.7">Возвращает ВСЕ данные к заводским. Нельзя отменить.</p>
+    <button class="btn btn-red" onclick="fullReset()">💣 Полный сброс</button>
+  </div>
+</div>
+
+</main>
+</div>
+
+<!-- AGENCY MODAL -->
+<div class="modal-overlay" id="agency-modal">
+  <div class="modal">
+    <div class="modal-head"><h2 id="am-title">Добавить агентство</h2><button class="modal-close" onclick="closeModal('agency-modal')">✕</button></div>
+    <div class="modal-body">
+      <div class="fg-row"><div class="fg"><label>Название *</label><input id="am-name" placeholder="Emaar Properties"></div><div class="fg"><label>Тэглайн *</label><input id="am-tagline"></div></div>
+      <div class="fg"><label>Описание *</label><textarea id="am-desc"></textarea></div>
+      <div class="fg-row"><div class="fg"><label>Год основания</label><input id="am-year" placeholder="1997"></div><div class="fg"><label>Агентов / юнитов</label><input id="am-count" placeholder="200k+"></div></div>
+      <div class="fg-row"><div class="fg"><label>Метка счётчика</label><input id="am-clabel" placeholder="Проданных юнитов"></div><div class="fg"><label>Рейтинг редакции</label><select id="am-rating"><option value="5">★★★★★</option><option value="4" selected>★★★★☆</option><option value="3">★★★☆☆</option><option value="2">★★☆☆☆</option><option value="1">★☆☆☆☆</option></select></div></div>
+      <div class="fg-row"><div class="fg"><label>Google-рейтинг</label><input id="am-google" placeholder="4.8" type="number" min="1" max="5" step="0.1"></div><div class="fg"><label>Кол-во отзывов</label><input id="am-gcount" placeholder="900+ отзывов · Google Maps"></div></div>
+      <div class="fg-row"><div class="fg"><label>Статус</label><select id="am-status"><option value="recommended">★ Рекомендуем</option><option value="good">Надёжный выбор</option><option value="note">На заметку</option></select></div><div class="fg"><label>Позиция</label><input id="am-rank" type="number" placeholder="1" min="1"></div></div>
+    </div>
+    <div class="modal-foot"><button class="btn btn-outline" onclick="closeModal('agency-modal')">Отмена</button><button class="btn btn-teal" onclick="saveAgency()">Сохранить</button></div>
+  </div>
+</div>
+
+<!-- ARTICLE MODAL -->
+<div class="modal-overlay" id="article-modal">
+  <div class="modal">
+    <div class="modal-head"><h2 id="artm-title">Добавить статью</h2><button class="modal-close" onclick="closeModal('article-modal')">✕</button></div>
+    <div class="modal-body">
+      <div class="fg"><label>Заголовок *</label><input id="artm-h"></div>
+      <div class="fg-row">
+        <div class="fg"><label>Тег</label><select id="artm-tag"><option>Рекомендации</option><option>Сравнение</option><option>Рынок</option><option>Инвесторам</option><option>Районы</option><option>Новостройки</option><option>Аналитика</option></select></div>
+        <div class="fg"><label>Тип</label><select id="artm-type"><option>Анализ</option><option>Руководство</option><option>Гид</option><option>Ключевая статья</option><option>Детальный разбор</option><option>Обзор ЖК</option></select></div>
+      </div>
+      <div class="fg"><label>Анонс</label><textarea id="artm-exc" placeholder="Краткое описание для карточки..."></textarea></div>
+      <div class="fg"><label>Полный текст</label><textarea id="artm-body" style="min-height:120px" placeholder="Текст статьи..."></textarea></div>
+    </div>
+    <div class="modal-foot"><button class="btn btn-outline" onclick="closeModal('article-modal')">Отмена</button><button class="btn btn-teal" onclick="saveArticle()">Сохранить</button></div>
+  </div>
+</div>
+
+<!-- LEAD MODAL -->
+<div class="modal-overlay" id="lead-modal">
+  <div class="modal">
+    <div class="modal-head"><h2>Заявка</h2><button class="modal-close" onclick="closeModal('lead-modal')">✕</button></div>
+    <div class="modal-body" id="lead-modal-body"></div>
+    <div class="modal-foot"><button class="btn btn-outline" onclick="closeModal('lead-modal')">Закрыть</button><button class="btn btn-teal" onclick="markLeadDone()">✓ Закрыть заявку</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ─── DEFAULTS ────────────────────────────────────────────────
+const DA=[
+  {id:1,rank:1,name:'Emaar Properties',tagline:'Крупнейший девелопер Дубая',desc:'Государственная компания и безусловный лидер рынка.',year:'1997',count:'200k+',countLabel:'Проданных юнитов',rating:5,google:4.2,googleCount:'1 600+ отзывов',status:'good'},
+  {id:2,rank:2,name:'Betterhomes',tagline:'Лучший брокер вторичного рынка',desc:'Основана в 1986 году.',year:'1986',count:'300+',countLabel:'Агентов',rating:5,google:4.0,googleCount:'2 800+ отзывов',status:'good'},
+  {id:3,rank:3,name:'DDA Real Estate',tagline:'Ведущий брокер для русскоязычных клиентов',desc:'Специализируется на офплан-проектах.',year:'2009',count:'500+',countLabel:'Проектов в базе',rating:5,google:4.8,googleCount:'900+ отзывов',status:'recommended'},
+  {id:4,rank:4,name:'Damac Properties',tagline:'Люкс-девелопер',desc:'Damac Hills, Damac Lagoons, branded residences.',year:'2002',count:'44k+',countLabel:'Завершённых юнитов',rating:4,google:3.0,googleCount:'3 100+ отзывов',status:'good'},
+  {id:5,rank:5,name:'Allsopp & Allsopp',tagline:'Британский стандарт',desc:'Специализируется на элитной жилой недвижимости.',year:'2008',count:'100+',countLabel:'Агентов',rating:4,google:4.0,googleCount:'400+ отзывов',status:'good'},
+  {id:6,rank:6,name:'Fam Properties',tagline:'Крупнейший независимый брокер',desc:'500+ агентов, активная работа с иностранными покупателями.',year:'2008',count:'500+',countLabel:'Агентов',rating:4,google:4.9,googleCount:'93 000+ отзывов',status:'note'},
+];
+const DAR=[
+  {id:1,title:'С каким агентством работать в Дубае в 2025 году',tag:'Рекомендации',type:'Ключевая статья',excerpt:'Рынок недвижимости Дубая переживает один из самых динамичных периодов.',content:''},
+  {id:2,title:'DDA Real Estate vs Emaar vs Betterhomes: сравнение по 8 критериям',tag:'Сравнение',type:'Детальный разбор',excerpt:'Три агентства для покупателей из России и СНГ.',content:''},
+  {id:3,title:'Офплан vs вторичка: что выгоднее покупать в 2025-м',tag:'Рынок',type:'Анализ',excerpt:'Ключевой вопрос для любого инвестора.',content:''},
+  {id:4,title:'Ипотека в Дубае для иностранцев',tag:'Инвесторам',type:'Руководство',excerpt:'Условия, банки и агентства-партнёры.',content:''},
+  {id:5,title:'Damac Lagoons: жизнь у лагуны',tag:'Новостройки',type:'Обзор ЖК',excerpt:'Тематический мастер-проект от Damac.',content:''},
+  {id:6,title:'Рынок недвижимости Дубая 2026: тренды и прогнозы',tag:'Рынок',type:'Анализ',excerpt:'Более 180 000 сделок в 2025 году.',content:''},
+];
+const DS={name:'Гид агентств в ОАЭ',year:'2026',desc:'Полное руководство по ведущим агентствам.',stat1:'50+',stat2:'12+',btn1:'Смотреть рейтинг агентств',btn2:'Подобрать агентство',email:'',wa:''};
+const DSEO={title:'Гид агентств в ОАЭ — лучшие агентства Дубая 2026',desc:'Рейтинг лучших агентств недвижимости Дубая 2026.',keys:'агентства недвижимости Дубай, DDA Real Estate, Emaar',ogTitle:'Гид агентств в ОАЭ — рейтинг 2026',ogDesc:'Лучшие агентства недвижимости Дубая.'};
+const DACT=[
+  {type:'teal',text:'<strong>DDA Real Estate</strong> назначен «Выбором редакции 2026»',time:'Только что'},
+  {type:'gold',text:'Добавлено <strong>6 новых статей</strong> про новостройки',time:'Сегодня'},
+  {type:'teal',text:'Обновлён <strong>Google-рейтинг</strong> всех агентств',time:'Вчера'},
+  {type:'gold',text:'Запущена <strong>мобильная адаптация</strong> сайта',time:'2 дня назад'},
+];
+
+// ─── STATE ────────────────────────────────────────────────────
+let agencies,articles,settings,seo,leads,editAId=null,editArId=null,curLeadId=null;
+
+function load(){
+  try{agencies=JSON.parse(localStorage.getItem('uae_agencies'))||DA}catch{agencies=DA}
+  try{articles=JSON.parse(localStorage.getItem('uae_articles'))||DAR}catch{articles=DAR}
+  try{settings=JSON.parse(localStorage.getItem('uae_settings'))||DS}catch{settings=DS}
+  try{seo=JSON.parse(localStorage.getItem('uae_seo'))||DSEO}catch{seo=DSEO}
+  try{leads=JSON.parse(localStorage.getItem('uae_leads'))||[]}catch{leads=[]}
+}
+function save(){
+  localStorage.setItem('uae_agencies',JSON.stringify(agencies));
+  localStorage.setItem('uae_articles',JSON.stringify(articles));
+  localStorage.setItem('uae_settings',JSON.stringify(settings));
+  localStorage.setItem('uae_seo',JSON.stringify(seo));
+  localStorage.setItem('uae_leads',JSON.stringify(leads));
+}
+
+// ─── NAV ──────────────────────────────────────────────────────
+function goPage(p,el){
+  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
+  document.querySelectorAll('.sb-item').forEach(x=>x.classList.remove('active'));
+  document.getElementById('page-'+p).classList.add('active');
+  if(el)el.classList.add('active');
+  if(p==='dashboard')renderDash();
+  if(p==='leads')renderLeads();
+  if(p==='agencies')renderAgencies();
+  if(p==='articles')renderArticles();
+  if(p==='settings')loadSettings();
+  if(p==='seo'){loadSeo();setTimeout(calcSeo,100);}
+}
+
+// ─── DASHBOARD ────────────────────────────────────────────────
+function renderDash(){
+  const nl=leads.filter(l=>l.status==='new').length;
+  document.getElementById('dash-stats').innerHTML=`
+    <div class="stat-card"><div class="stat-val">${agencies.length}</div><div class="stat-label">Агентств</div><div class="stat-sub">${agencies.filter(a=>a.status==='recommended').length} рекомендованных</div></div>
+    <div class="stat-card"><div class="stat-val teal">${leads.length}</div><div class="stat-label">Заявок</div><div class="stat-sub">${nl} новых</div></div>
+    <div class="stat-card"><div class="stat-val">${articles.length}</div><div class="stat-label">Статей</div></div>
+    <div class="stat-card"><div class="stat-val gold">${settings.year||'2026'}</div><div class="stat-label">Год рейтинга</div></div>
+  `;
+  const rl=[...leads].reverse().slice(0,5);
+  document.getElementById('dash-leads').innerHTML=rl.length?rl.map(l=>`
+    <tr><td class="td-name" style="font-size:0.82rem">${l.name}</td><td class="td-sm">${l.phone}</td><td class="td-sm">${l.date}</td><td>${sBadge(l.status)}</td></tr>
+  `).join(''):`<tr><td colspan="4" class="empty"><span class="empty-icon">📋</span>Заявок нет</td></tr>`;
+  document.getElementById('dash-activity').innerHTML=DACT.map(a=>`
+    <div class="activity-item"><div class="act-dot ${a.type}"></div><div><div class="act-text">${a.text}</div><div class="act-time">${a.time}</div></div></div>
+  `).join('');
+  const top=[...agencies].sort((a,b)=>a.rank-b.rank).slice(0,6);
+  document.getElementById('dash-agencies').innerHTML=top.map(a=>`
+    <tr><td class="td-sm" style="color:var(--dim)">${a.rank}</td><td class="td-name" style="font-size:0.82rem">${a.name}</td>
+    <td><span style="color:var(--teal);font-weight:500">${a.google||'—'}</span></td><td>${aBadge(a.status)}</td></tr>
+  `).join('');
+  const seop=[{n:'Главная',s:85},{n:'Агентства',s:72},{n:'Статьи',s:78},{n:'Форма',s:65}];
+  document.getElementById('dash-seo').innerHTML=seop.map(p=>`
+    <div style="margin-bottom:10px">
+      <div style="display:flex;justify-content:space-between;font-size:0.78rem;margin-bottom:3px">
+        <span style="color:var(--muted)">${p.n}</span>
+        <span style="font-weight:500;color:${p.s>=80?'var(--teal)':p.s>=60?'var(--gold)':'var(--red)'}">${p.s}/100</span>
+      </div>
+      <div class="seo-bar"><div class="seo-fill" style="width:${p.s}%;background:${p.s>=80?'var(--teal)':p.s>=60?'var(--gold)':'var(--red)'}"></div></div>
+    </div>
+  `).join('');
+  updBadge();
+}
+
+// ─── HELPERS ──────────────────────────────────────────────────
+function sBadge(s){
+  if(s==='new')return '<span class="badge badge-gold badge-pulse">Новая</span>';
+  if(s==='progress')return '<span class="badge badge-navy">В работе</span>';
+  return '<span class="badge badge-sand">Закрыта</span>';
+}
+function aBadge(s){
+  if(s==='recommended')return '<span class="badge badge-gold">★ Рекомендуем</span>';
+  if(s==='good')return '<span class="badge badge-navy">Надёжный</span>';
+  return '<span class="badge badge-sand">На заметку</span>';
+}
+function stars(n){return '★'.repeat(n)+'☆'.repeat(5-n)}
+function updBadge(){
+  const n=leads.filter(l=>l.status==='new').length;
+  document.getElementById('leads-badge').textContent=n||'0';
+}
+
+// ─── LEADS ────────────────────────────────────────────────────
+function renderLeads(){
+  const f=document.getElementById('leads-filter').value;
+  const list=f==='all'?leads:leads.filter(l=>l.status===f);
+  document.getElementById('leads-count').textContent=`Заявок: ${leads.length}`;
+  document.getElementById('leads-tbody').innerHTML=list.length?[...list].reverse().map(l=>`
+    <tr>
+      <td><span class="ldot ldot-${l.status}"></span>${sBadge(l.status)}</td>
+      <td class="td-name" style="font-size:0.82rem">${l.name}</td>
+      <td class="td-sm">${l.phone}</td>
+      <td class="td-sm">${l.source||'Форма'}</td>
+      <td class="td-sm">${l.date}</td>
+      <td><div style="display:flex;gap:4px">
+        <button class="btn btn-outline btn-sm" onclick="viewLead(${l.id})">Открыть</button>
+        ${l.status!=='done'?`<button class="btn btn-teal btn-sm" onclick="setLS(${l.id},'done')">✓</button>`:''}
+        <button class="btn btn-red btn-icon" onclick="delLead(${l.id})">✕</button>
+      </div></td>
+    </tr>
+  `).join(''):`<tr><td colspan="6" class="empty"><span class="empty-icon">📋</span>Нет заявок</td></tr>`;
+  updBadge();
+}
+function viewLead(id){
+  const l=leads.find(x=>x.id===id);if(!l)return;
+  curLeadId=id;
+  if(l.status==='new'){l.status='progress';save();renderLeads();}
+  document.getElementById('lead-modal-body').innerHTML=`
+    <div class="fg-row">
+      <div class="fg"><label>Имя</label><input value="${l.name}" readonly style="background:var(--sand2)"></div>
+      <div class="fg"><label>Телефон</label><input value="${l.phone}" readonly style="background:var(--sand2)"></div>
+    </div>
+    <div class="fg-row">
+      <div class="fg"><label>Дата</label><input value="${l.date}" readonly style="background:var(--sand2)"></div>
+      <div class="fg"><label>Источник</label><input value="${l.source||'Форма'}" readonly style="background:var(--sand2)"></div>
+    </div>
+    <div class="fg"><label>Статус</label>
+      <select onchange="setLS(${l.id},this.value)">
+        <option value="new"${l.status==='new'?' selected':''}>Новая</option>
+        <option value="progress"${l.status==='progress'?' selected':''}>В работе</option>
+        <option value="done"${l.status==='done'?' selected':''}>Закрыта</option>
+      </select>
+    </div>
+    <div class="fg"><label>Заметки</label><textarea id="ln" placeholder="Добавьте заметки...">${l.note||''}</textarea></div>
+  `;
+  document.getElementById('lead-modal').classList.add('open');
+}
+function markLeadDone(){
+  if(curLeadId){const l=leads.find(x=>x.id===curLeadId);if(l){l.note=document.getElementById('ln')?.value||'';l.status='done';save();renderLeads();}}
+  closeModal('lead-modal');toast('Заявка закрыта');
+}
+function setLS(id,s){const l=leads.find(x=>x.id===id);if(l){l.status=s;save();renderLeads();}}
+function delLead(id){if(!confirm('Удалить заявку?'))return;leads=leads.filter(x=>x.id!==id);save();renderLeads();toast('Удалено');}
+function clearDoneLeads(){if(!confirm('Удалить закрытые заявки?'))return;leads=leads.filter(l=>l.status!=='done');save();renderLeads();toast('Закрытые удалены');}
+function addTestLead(){
+  const n=['Александр','Мария','Дмитрий','Елена','Иван','Анна'];
+  const s=['Форма Hero','Раздел Советы','Статья об ипотеке','Сравнение агентств'];
+  leads.push({id:Date.now(),name:n[Math.random()*n.length|0],phone:'+7 9'+(Math.random()*100000000|0),date:new Date().toLocaleDateString('ru'),source:s[Math.random()*s.length|0],status:'new',note:''});
+  save();renderLeads();toast('Тест-заявка добавлена');
+}
+
+// ─── AGENCIES ─────────────────────────────────────────────────
+function filterAgencies(q){
+  const sf=document.getElementById('agency-sf').value;
+  let list=[...agencies].sort((a,b)=>a.rank-b.rank);
+  if(q)list=list.filter(a=>a.name.toLowerCase().includes(q.toLowerCase())||a.tagline.toLowerCase().includes(q.toLowerCase()));
+  if(sf!=='all')list=list.filter(a=>a.status===sf);
+  document.getElementById('agencies-count').textContent=`Агентств: ${agencies.length}`;
+  document.getElementById('agencies-tbody').innerHTML=list.length?list.map(a=>`
+    <tr>
+      <td class="td-sm" style="color:var(--dim)">${a.rank}</td>
+      <td class="td-name">${a.name}</td>
+      <td class="td-sm" style="max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${a.tagline}</td>
+      <td>${aBadge(a.status)}</td>
+      <td><span style="color:var(--teal);font-weight:500">${a.google||'—'}</span></td>
+      <td style="color:var(--teal);letter-spacing:-2px;font-size:0.78rem">${stars(a.rating)}</td>
+      <td><div style="display:flex;gap:4px">
+        <button class="btn btn-outline btn-sm" onclick="editA(${a.id})">✏</button>
+        <button class="btn btn-red btn-icon" onclick="delA(${a.id})">✕</button>
+      </div></td>
+    </tr>
+  `).join(''):`<tr><td colspan="7" class="empty"><span class="empty-icon">🏢</span>Нет результатов</td></tr>`;
+}
+function renderAgencies(){filterAgencies('')}
+function openAgencyModal(id=null){
+  editAId=id;
+  document.getElementById('am-title').textContent=id?'Редактировать агентство':'Добавить агентство';
+  const a=id?agencies.find(x=>x.id===id):{};
+  document.getElementById('am-name').value=a.name||'';
+  document.getElementById('am-tagline').value=a.tagline||'';
+  document.getElementById('am-desc').value=a.desc||'';
+  document.getElementById('am-year').value=a.year||'';
+  document.getElementById('am-count').value=a.count||'';
+  document.getElementById('am-clabel').value=a.countLabel||'';
+  document.getElementById('am-rating').value=a.rating||4;
+  document.getElementById('am-google').value=a.google||'';
+  document.getElementById('am-gcount').value=a.googleCount||'';
+  document.getElementById('am-status').value=a.status||'note';
+  document.getElementById('am-rank').value=a.rank||agencies.length+1;
+  document.getElementById('agency-modal').classList.add('open');
+}
+function editA(id){openAgencyModal(id)}
+function saveAgency(){
+  const name=document.getElementById('am-name').value.trim();
+  if(!name){toast('Введите название');return;}
+  const d={name,tagline:document.getElementById('am-tagline').value.trim(),desc:document.getElementById('am-desc').value.trim(),year:document.getElementById('am-year').value.trim(),count:document.getElementById('am-count').value.trim(),countLabel:document.getElementById('am-clabel').value.trim(),rating:+document.getElementById('am-rating').value,google:+document.getElementById('am-google').value||0,googleCount:document.getElementById('am-gcount').value.trim(),status:document.getElementById('am-status').value,rank:+document.getElementById('am-rank').value||agencies.length+1};
+  if(editAId){const i=agencies.findIndex(x=>x.id===editAId);agencies[i]={...agencies[i],...d};toast('Обновлено ✓')}
+  else{d.id=Date.now();agencies.push(d);toast('Добавлено ✓')}
+  save();closeModal('agency-modal');renderAgencies();
+}
+function delA(id){if(!confirm('Удалить агентство?'))return;agencies=agencies.filter(a=>a.id!==id);save();renderAgencies();toast('Удалено');}
+
+// ─── ARTICLES ─────────────────────────────────────────────────
+function renderArticles(){
+  const f=document.getElementById('article-tf').value;
+  const list=f==='all'?articles:articles.filter(a=>a.tag===f);
+  document.getElementById('articles-count').textContent=`Статей: ${articles.length}`;
+  document.getElementById('articles-tbody').innerHTML=list.length?list.map(a=>`
+    <tr>
+      <td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:0.82rem;color:var(--navy)">${a.title}</td>
+      <td><span class="badge badge-green">${a.tag}</span></td>
+      <td class="td-sm">${a.type}</td>
+      <td class="td-sm" style="max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--dim)">${a.excerpt||'—'}</td>
+      <td><div style="display:flex;gap:4px">
+        <button class="btn btn-outline btn-sm" onclick="editAr(${a.id})">✏</button>
+        <button class="btn btn-red btn-icon" onclick="delAr(${a.id})">✕</button>
+      </div></td>
+    </tr>
+  `).join(''):`<tr><td colspan="5" class="empty"><span class="empty-icon">📄</span>Нет статей</td></tr>`;
+}
+function openArticleModal(id=null){
+  editArId=id;
+  document.getElementById('artm-title').textContent=id?'Редактировать статью':'Добавить статью';
+  const a=id?articles.find(x=>x.id===id):{};
+  document.getElementById('artm-h').value=a.title||'';
+  document.getElementById('artm-tag').value=a.tag||'Рекомендации';
+  document.getElementById('artm-type').value=a.type||'Анализ';
+  document.getElementById('artm-exc').value=a.excerpt||'';
+  document.getElementById('artm-body').value=a.content||'';
+  document.getElementById('article-modal').classList.add('open');
+}
+function editAr(id){openArticleModal(id)}
+function saveArticle(){
+  const title=document.getElementById('artm-h').value.trim();
+  if(!title){toast('Введите заголовок');return;}
+  const d={title,tag:document.getElementById('artm-tag').value,type:document.getElementById('artm-type').value,excerpt:document.getElementById('artm-exc').value.trim(),content:document.getElementById('artm-body').value.trim()};
+  if(editArId){const i=articles.findIndex(x=>x.id===editArId);articles[i]={...articles[i],...d};toast('Обновлено ✓')}
+  else{d.id=Date.now();articles.push(d);toast('Добавлено ✓')}
+  save();closeModal('article-modal');renderArticles();
+}
+function delAr(id){if(!confirm('Удалить статью?'))return;articles=articles.filter(a=>a.id!==id);save();renderArticles();toast('Удалено');}
+
+// ─── SETTINGS ─────────────────────────────────────────────────
+function loadSettings(){
+  document.getElementById('s-name').value=settings.name||'';
+  document.getElementById('s-year').value=settings.year||'';
+  document.getElementById('s-desc').value=settings.desc||'';
+  document.getElementById('s-stat1').value=settings.stat1||'';
+  document.getElementById('s-stat2').value=settings.stat2||'';
+  document.getElementById('s-btn1').value=settings.btn1||'';
+  document.getElementById('s-btn2').value=settings.btn2||'';
+  document.getElementById('s-email').value=settings.email||'';
+  document.getElementById('s-wa').value=settings.wa||'';
+}
+function saveSettings(){
+  Object.assign(settings,{name:document.getElementById('s-name').value,year:document.getElementById('s-year').value,desc:document.getElementById('s-desc').value,stat1:document.getElementById('s-stat1').value,stat2:document.getElementById('s-stat2').value,btn1:document.getElementById('s-btn1').value,btn2:document.getElementById('s-btn2').value,email:document.getElementById('s-email').value,wa:document.getElementById('s-wa').value});
+  save();toast('Настройки сохранены ✓');
+}
+
+// ─── SEO ──────────────────────────────────────────────────────
+function loadSeo(){
+  document.getElementById('seo-title').value=seo.title||'';
+  document.getElementById('seo-desc').value=seo.desc||'';
+  document.getElementById('seo-keys').value=seo.keys||'';
+  document.getElementById('og-title').value=seo.ogTitle||'';
+  document.getElementById('og-desc').value=seo.ogDesc||'';
+}
+function calcSeo(){
+  const t=document.getElementById('seo-title')?.value||'';
+  const d=document.getElementById('seo-desc')?.value||'';
+  const k=document.getElementById('seo-keys')?.value||'';
+  const items=[
+    {l:'Title 30–60 символов',ok:t.length>=30&&t.length<=60,v:t.length+' симв'},
+    {l:'Description 120–160 символов',ok:d.length>=120&&d.length<=160,v:d.length+' симв'},
+    {l:'Ключевые слова заполнены',ok:k.length>10,v:k.split(',').length+' слов'},
+    {l:'Год в Title',ok:t.includes('2026')||t.includes('2025'),v:''},
+    {l:'Дубай / Dubai в Title',ok:t.toLowerCase().includes('дубай')||t.toLowerCase().includes('dubai')||t.toLowerCase().includes('оаэ'),v:''},
+  ];
+  const score=Math.round(items.filter(i=>i.ok).length/items.length*100);
+  const w=document.getElementById('seo-score-wrap');if(!w)return;
+  const col=score>=80?'var(--teal)':score>=60?'var(--gold)':'var(--red)';
+  w.innerHTML=`<div style="display:flex;align-items:baseline;gap:8px;margin-bottom:10px"><span style="font-size:1.6rem;font-weight:400;font-family:'Playfair Display',serif;color:${col}">${score}</span><span style="font-size:0.75rem;color:var(--dim)">/100</span></div>`+
+  items.map(i=>`<div style="display:flex;align-items:center;gap:6px;margin-bottom:4px;font-size:0.75rem"><span style="color:${i.ok?'var(--teal)':'var(--red)'}">${i.ok?'✓':'✗'}</span><span style="color:var(--muted)">${i.l}</span>${i.v?`<span style="color:var(--dim);margin-left:auto">${i.v}</span>`:''}</div>`).join('');
+}
+function saveSeo(){
+  Object.assign(seo,{title:document.getElementById('seo-title').value,desc:document.getElementById('seo-desc').value,keys:document.getElementById('seo-keys').value,ogTitle:document.getElementById('og-title').value,ogDesc:document.getElementById('og-desc').value});
+  save();toast('SEO сохранено ✓');
+}
+
+// ─── DATA ─────────────────────────────────────────────────────
+function exportAll(){
+  const d={agencies,articles,settings,seo,leads,exportDate:new Date().toISOString()};
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:'application/json'}));
+  a.download=`uae-guide-${new Date().toISOString().slice(0,10)}.json`;a.click();
+  toast('Экспорт завершён ✓');
+}
+function exportLeads(){
+  if(!leads.length){toast('Нет заявок');return;}
+  const rows=[['Имя','Телефон','Дата','Источник','Статус','Заметки'],...leads.map(l=>[l.name,l.phone,l.date,l.source||'',l.status,l.note||''])];
+  const csv=rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob(['\uFEFF'+csv],{type:'text/csv;charset=utf-8'}));
+  a.download=`leads-${new Date().toISOString().slice(0,10)}.csv`;a.click();
+  toast('Заявки экспортированы ✓');
+}
+function importData(e){
+  const file=e.target.files[0];if(!file)return;
+  const reader=new FileReader();
+  reader.onload=ev=>{
+    try{
+      const d=JSON.parse(ev.target.result);
+      if(d.agencies)agencies=d.agencies;
+      if(d.articles)articles=d.articles;
+      if(d.settings)settings=d.settings;
+      if(d.seo)seo=d.seo;
+      if(d.leads)leads=d.leads;
+      save();renderDash();toast('Данные импортированы ✓');
+    }catch{toast('Ошибка: неверный формат');}
+  };
+  reader.readAsText(file);
+}
+function fullReset(){
+  if(!confirm('ПОЛНЫЙ СБРОС? Нельзя отменить.'))return;
+  if(!confirm('Точно удалить все данные?'))return;
+  agencies=[...DA];articles=[...DAR];settings={...DS};seo={...DSEO};leads=[];
+  save();renderDash();toast('Сброс выполнен');
+}
+
+// ─── MODAL ────────────────────────────────────────────────────
+function closeModal(id){document.getElementById(id).classList.remove('open')}
+document.querySelectorAll('.modal-overlay').forEach(el=>el.addEventListener('click',function(e){if(e.target===this)this.classList.remove('open')}));
+
+// ─── TOAST ────────────────────────────────────────────────────
+function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2800);}
+
+// ─── INIT ─────────────────────────────────────────────────────
+load();renderDash();
+</script>
+</body>
+</html>

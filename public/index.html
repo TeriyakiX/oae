@@ -1,0 +1,2109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Гид агентств в ОАЭ</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0F2140;
+    --navy-2: #162B52;
+    --navy-3: #1E3A6E;
+    --teal: #1D9E75;
+    --teal-light: #5DCAA5;
+    --teal-dim: #0F6E56;
+    --sand: #F5F0E8;
+    --sand-2: #EDE6D8;
+    --sand-3: #DDD5C3;
+    --cream: #FDFAF5;
+    --text: #0F2140;
+    --text-muted: #4A5568;
+    --text-dim: #8899AA;
+    --border: rgba(15,33,64,0.1);
+    --border-teal: rgba(29,158,117,0.35);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.2rem 3rem;
+    background: rgba(253,250,245,0.95);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--navy);
+    text-decoration: none;
+  }
+  .nav-hamburger { display: none; }
+  .nav-links { display: flex; gap: 2.2rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--text-muted); text-decoration: none; transition: color 0.25s;
+  }
+  .nav-links a:hover { color: var(--teal); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 8rem 3rem 5rem;
+    position: relative; overflow: hidden;
+    background: transparent;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(to right, rgba(15,33,64,0.97) 0%, rgba(15,33,64,0.92) 45%, rgba(15,33,64,0.65) 72%, rgba(15,33,64,0.3) 100%),
+      radial-gradient(ellipse 40% 50% at 10% 85%, rgba(93,202,165,0.05) 0%, transparent 50%);
+  }
+  .hero-dots {
+    position: absolute; inset: 0; opacity: 0.04;
+    background-image: radial-gradient(circle, #5DCAA5 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .hero-photo {
+    position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%;
+    background: url("") center/cover no-repeat;
+    mask-image: linear-gradient(to right, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.4) 35%, rgba(0,0,0,0.75) 60%, black 100%);
+    -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.4) 35%, rgba(0,0,0,0.75) 60%, black 100%);
+    opacity: 0.45;
+  }
+  .hero-content { position: relative; max-width: 780px; }
+  .hero-eyebrow {
+    font-size: 0.7rem; letter-spacing: 0.32em; text-transform: uppercase;
+    color: var(--teal-light); margin-bottom: 1.5rem;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 6vw, 5.2rem);
+    font-weight: 400; line-height: 1.1; margin-bottom: 2rem;
+    color: var(--sand);
+  }
+  .hero h1 em { font-style: italic; color: var(--teal-light); }
+  .hero-desc {
+    font-size: 1rem; color: rgba(245,240,232,0.6);
+    max-width: 520px; margin-bottom: 3rem; line-height: 1.85;
+  }
+  .hero-cta {
+    display: inline-flex; align-items: center; gap: 0.75rem;
+    padding: 0.95rem 2.4rem;
+    background: var(--teal); color: #fff;
+    text-decoration: none; font-size: 0.82rem;
+    letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500;
+    border-radius: 3px; transition: background 0.3s;
+  }
+  .hero-cta:hover { background: var(--teal-dim); }
+  .hero-stats {
+    position: absolute; right: 3rem; bottom: 4rem;
+    display: flex; gap: 3rem;
+  }
+  .hero-stat { text-align: right; }
+  .hero-stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem; font-weight: 400;
+    color: var(--teal-light); line-height: 1;
+  }
+  .hero-stat-label {
+    font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: rgba(245,240,232,0.35); margin-top: 0.4rem;
+  }
+
+  section { padding: 6rem 3rem; }
+  .section-label {
+    font-size: 0.68rem; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--teal); margin-bottom: 0.9rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem); font-weight: 400;
+    line-height: 1.15; margin-bottom: 1.4rem; color: var(--navy);
+  }
+  .section-title em { font-style: italic; color: var(--teal); }
+  .section-desc { color: var(--text-muted); max-width: 560px; line-height: 1.9; font-size: 0.95rem; }
+  .divider { width: 100%; height: 1px; background: linear-gradient(90deg, transparent, var(--border-teal), transparent); }
+
+  /* AGENCIES */
+  .agencies { background: var(--sand); }
+  .agencies-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem; margin-top: 4rem;
+  }
+  .agency-card {
+    background: var(--cream); border: 1px solid var(--border);
+    border-radius: 4px; padding: 2.5rem; position: relative;
+    transition: box-shadow 0.3s, transform 0.3s; cursor: default; overflow: hidden;
+  }
+  .agency-card::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px; background: transparent; transition: background 0.3s;
+  }
+  .agency-card:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(15,33,64,0.1); }
+  .agency-card:hover::after { background: var(--teal); }
+  .agency-rank {
+    font-family: 'Playfair Display', serif; font-size: 4rem; font-weight: 400;
+    color: var(--sand-3); position: absolute; top: 1.2rem; right: 1.8rem;
+    line-height: 1; user-select: none;
+  }
+  .agency-badge {
+    display: inline-block; font-size: 0.63rem; letter-spacing: 0.16em;
+    text-transform: uppercase; padding: 0.3rem 0.85rem; border-radius: 2px;
+    margin-bottom: 1.2rem; font-weight: 500;
+  }
+  .agency-badge.recommended { background: var(--teal); color: #fff; }
+  .agency-badge.good { background: var(--navy); color: #fff; }
+  .agency-badge.note { background: var(--sand-3); color: var(--navy); }
+  .agency-name {
+    font-family: 'Playfair Display', serif; font-size: 1.65rem; font-weight: 400;
+    margin-bottom: 0.3rem; color: var(--navy); line-height: 1.2;
+  }
+  .agency-tagline { font-size: 0.78rem; color: var(--teal); letter-spacing: 0.06em; margin-bottom: 1.2rem; font-weight: 500; }
+  .agency-desc { font-size: 0.87rem; color: var(--text-muted); line-height: 1.85; margin-bottom: 1.8rem; }
+  .agency-specs { display: flex; gap: 1.5rem; border-top: 1px solid var(--border); padding-top: 1.2rem; }
+  .agency-badge.gold-pick { background: linear-gradient(135deg,#C9A84C,#E8C96A); color: #0F2140; }
+  .agency-card.gold {
+    border-color: rgba(201,168,76,0.5);
+    background: linear-gradient(160deg, #FDFAF5 70%, rgba(201,168,76,0.06) 100%);
+  }
+  .agency-card.gold::after { background: linear-gradient(90deg,#C9A84C,#E8C96A) !important; }
+  .agency-card.gold:hover { box-shadow: 0 12px 40px rgba(201,168,76,0.18); }
+  .agency-spec-key { font-size: 0.67rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); margin-top: 0.1rem; }
+  .google-rating {
+    display: flex; align-items: center; gap: 0.6rem;
+    margin-top: 1rem; padding: 0.5rem 0.85rem;
+    background: var(--sand); border-radius: 3px; border: 1px solid var(--border);
+  }
+  .google-g {
+    width: 16px; height: 16px; border-radius: 50%; flex-shrink: 0;
+    background: linear-gradient(135deg,#4285f4 0%,#34a853 40%,#fbbc04 70%,#ea4335 100%);
+    display:flex; align-items:center; justify-content:center;
+    font-size: 0.6rem; font-weight: 700; color: #fff;
+  }
+  .google-score { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--navy); font-weight: 400; }
+  .google-stars { color: #FBBC04; font-size: 0.75rem; letter-spacing: -1px; }
+  .google-count { font-size: 0.7rem; color: var(--text-dim); }
+
+  /* ARTICLES */
+  .articles { background: var(--navy); }
+  .articles .section-title { color: var(--sand); }
+  .articles .section-title em { color: var(--teal-light); }
+  .articles .section-label { color: var(--teal-light); }
+  .articles-grid {
+    display: grid; grid-template-columns: 1.5fr 1fr;
+    gap: 1px; background: rgba(255,255,255,0.07);
+    margin-top: 3.5rem; border: 1px solid rgba(255,255,255,0.07); border-radius: 4px; overflow: hidden;
+  }
+  .article-card {
+    background: var(--navy-2); padding: 2.8rem;
+    display: flex; flex-direction: column; gap: 1rem; transition: background 0.3s;
+  }
+  .article-card.featured { grid-row: span 2; }
+  .article-card:hover { background: var(--navy-3); }
+  .article-meta { display: flex; align-items: center; gap: 1rem; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(245,240,232,0.38); }
+  .article-meta-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--teal-light); flex-shrink: 0; }
+  .article-tag { color: var(--teal-light); }
+  .article-title { font-family: 'Playfair Display', serif; font-weight: 400; color: var(--sand); line-height: 1.3; }
+  .article-card.featured .article-title { font-size: 1.9rem; }
+  .article-card:not(.featured) .article-title { font-size: 1.2rem; }
+  .article-excerpt { font-size: 0.87rem; color: rgba(245,240,232,0.52); line-height: 1.85; flex: 1; }
+  .article-card:not(.featured) .article-excerpt { display: none; }
+  .article-link {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--teal-light); text-decoration: none; font-weight: 500; transition: gap 0.2s;
+  }
+  .article-link:hover { gap: 0.9rem; }
+  .article-link::after { content: '→'; }
+
+  /* ARTICLE FULL */
+  .article-section { background: var(--sand); }
+  .article-full {
+    background: var(--cream); border: 1px solid var(--border);
+    border-radius: 4px; padding: 3.5rem; margin-top: 2rem;
+  }
+  .article-full h2 {
+    font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 400;
+    color: var(--navy); margin-bottom: 1.8rem; line-height: 1.2;
+  }
+  .article-full h3 {
+    font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700;
+    color: var(--teal-dim); margin: 2.2rem 0 0.8rem;
+  }
+  .article-full p { font-size: 0.92rem; color: var(--text-muted); line-height: 1.95; margin-bottom: 1rem; }
+  .article-full .highlight {
+    border-left: 3px solid var(--teal); padding: 1rem 1.8rem; margin: 2rem 0;
+    background: var(--sand); border-radius: 0 4px 4px 0;
+    font-family: 'Playfair Display', serif; font-size: 1.1rem; font-style: italic;
+    color: var(--navy); line-height: 1.7;
+  }
+  .rec-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.85rem; }
+  .rec-table th {
+    text-align: left; font-size: 0.67rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--text-dim); padding: 0.8rem 1rem; border-bottom: 1px solid var(--border);
+    background: var(--sand); font-weight: 500;
+  }
+  .rec-table td { padding: 0.95rem 1rem; border-bottom: 1px solid var(--border); color: var(--text-muted); vertical-align: top; }
+  .rec-table tr:hover td { background: var(--sand); }
+  .rec-table .name-col { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--navy); font-weight: 400; }
+  .star { color: var(--teal); letter-spacing: -2px; }
+
+  .rec-box { background: var(--navy); border-radius: 4px; padding: 2.8rem; margin-top: 3rem; }
+  .rec-box-label {
+    display: inline-block; font-size: 0.63rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--teal-light); border: 1px solid rgba(93,202,165,0.28); padding: 0.3rem 0.9rem;
+    border-radius: 2px; margin-bottom: 1.5rem;
+  }
+  .rec-box h3 { font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 400; color: var(--sand); margin-bottom: 1.2rem; }
+  .rec-box p { font-size: 0.88rem; color: rgba(245,240,232,0.62); line-height: 1.9; margin-bottom: 0.8rem; }
+  .rec-box strong { color: var(--teal-light); }
+  .rec-items { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.8rem; }
+  .rec-item {
+    padding: 0.7rem 1.3rem; border: 1px solid rgba(93,202,165,0.22);
+    border-radius: 2px; font-size: 0.8rem; color: rgba(245,240,232,0.65);
+    display: flex; align-items: center; gap: 0.6rem; background: rgba(29,158,117,0.08);
+  }
+  .rec-item .num { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--teal-light); }
+
+  /* TIPS */
+  .tips { background: var(--cream); }
+  .tips-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+  .tip-card {
+    background: var(--sand); border: 1px solid var(--border); border-radius: 4px;
+    padding: 2rem; transition: border-color 0.3s, background 0.3s;
+  }
+  .tip-card:hover { border-color: var(--teal); background: var(--cream); }
+  .tip-num { font-family: 'Playfair Display', serif; font-size: 2.8rem; font-weight: 400; color: var(--teal); opacity: 0.4; line-height: 1; margin-bottom: 1rem; }
+  .tip-title { font-family: 'Playfair Display', serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 0.7rem; color: var(--navy); }
+  .tip-body { font-size: 0.83rem; color: var(--text-muted); line-height: 1.85; }
+
+  footer {
+    background: var(--navy); border-top: 1px solid rgba(255,255,255,0.07);
+    padding: 3rem; display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 1rem;
+  }
+  .footer-logo { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--teal-light); }
+  .footer-note { font-size: 0.76rem; color: rgba(245,240,232,0.33); text-align: right; line-height: 1.7; }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+  .hero-content > * { animation: fadeUp 0.9s ease both; }
+  .hero-eyebrow { animation-delay: 0.1s; }
+  .hero h1 { animation-delay: 0.25s; }
+  .hero-desc { animation-delay: 0.4s; }
+  .hero-cta { animation-delay: 0.55s; }
+  .hero-stats { animation: fadeUp 0.9s 0.7s ease both; }
+
+  /* ═══════════════════════════════════════════════
+     RESPONSIVE — MOBILE, TABLET, MAC/DESKTOP
+  ═══════════════════════════════════════════════ */
+
+  /* ── Mac / Large Desktop (1440px+) ── */
+  @media (min-width: 1440px) {
+    nav { padding: 1.2rem 4rem; }
+    section { padding: 6rem 4rem; }
+    .hero { padding: 10rem 4rem 6rem; }
+    .hero-stats { right: 4rem; bottom: 5rem; gap: 4rem; }
+    .agencies-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  /* ── Tablet (769px – 1024px) ── */
+  @media (max-width: 1024px) and (min-width: 769px) {
+    nav { padding: 1rem 2rem; }
+    section { padding: 5rem 2rem; }
+    .hero { padding: 8rem 2rem 5rem; }
+    .hero h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); }
+    .hero-stats { right: 2rem; bottom: 3rem; gap: 2rem; }
+    .hero-stat-num { font-size: 2.2rem; }
+    .agencies-grid { grid-template-columns: repeat(2, 1fr); }
+    .tips-grid { grid-template-columns: repeat(2, 1fr); }
+    .articles-grid { grid-template-columns: 1fr 1fr; }
+    .article-card.featured { grid-column: span 2; grid-row: auto; }
+    .rec-table { display: block; overflow-x: auto; }
+    footer { padding: 2.5rem 2rem; }
+  }
+
+  /* ── Mobile (≤768px) ── */
+  @media (max-width: 768px) {
+
+    /* NAV — бургер-меню */
+    nav { padding: 0.9rem 1.2rem; }
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .nav-hamburger {
+      display: flex; flex-direction: column; gap: 5px; cursor: pointer;
+      background: none; border: none; padding: 4px;
+    }
+    .nav-hamburger span {
+      display: block; width: 22px; height: 2px;
+      background: var(--navy); border-radius: 2px;
+      transition: transform 0.3s, opacity 0.3s;
+    }
+    .nav-mobile-menu {
+      position: fixed; top: 56px; left: 0; right: 0;
+      background: var(--cream); border-bottom: 1px solid var(--border);
+      padding: 1rem 1.2rem 1.5rem;
+      display: none; flex-direction: column; gap: 0;
+      z-index: 99; box-shadow: 0 8px 24px rgba(15,33,64,0.12);
+    }
+    .nav-mobile-menu.open { display: flex; }
+    .nav-mobile-menu a {
+      font-size: 0.9rem; letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--navy); text-decoration: none;
+      padding: 0.8rem 0; border-bottom: 1px solid var(--border);
+      font-family: 'Outfit', sans-serif; font-weight: 400;
+    }
+    .nav-mobile-menu a:last-child { border-bottom: none; }
+
+    /* HERO */
+    .hero {
+      padding: 5.5rem 1.2rem 3.5rem;
+      min-height: auto;
+    }
+    .hero h1 { font-size: clamp(2rem, 8vw, 2.8rem); margin-bottom: 1.2rem; }
+    .hero-desc { font-size: 0.92rem; margin-bottom: 2rem; max-width: 100%; }
+    .hero-content { max-width: 100%; }
+    .hero-cta,
+    .hero-cta + button {
+      width: 100%; justify-content: center;
+      padding: 0.9rem 1rem; font-size: 0.8rem;
+    }
+    .hero-cta { flex: 1; }
+    .hero-content > div[style*="display:flex"] { flex-direction: column; gap: 0.75rem; }
+    .hero-stats {
+      position: static; display: flex; gap: 1.5rem;
+      margin-top: 2.5rem; flex-wrap: wrap;
+    }
+    .hero-stat { text-align: left; }
+    .hero-stat-num { font-size: 2rem; }
+    .hero-stat-label { font-size: 0.65rem; }
+
+    /* SECTIONS */
+    section { padding: 3rem 1.2rem; }
+    .section-title { font-size: clamp(1.6rem, 6vw, 2.2rem); }
+    .divider { margin: 0; }
+
+    /* AGENCIES */
+    .agencies-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .agency-card { padding: 1.6rem; }
+    .agency-rank { font-size: 2.8rem; top: 0.8rem; right: 1rem; }
+    .agency-name { font-size: 1.4rem; }
+    .agency-specs { gap: 1rem; flex-wrap: wrap; }
+    .google-rating { flex-wrap: wrap; gap: 0.4rem; }
+
+    /* ARTICLES GRID */
+    .articles-grid { grid-template-columns: 1fr; }
+    .article-card.featured { grid-row: auto; }
+    .article-card:not(.featured) .article-excerpt { display: block; }
+    .article-card { padding: 1.6rem; }
+    .article-card.featured .article-title { font-size: 1.5rem; }
+
+    /* ARTICLES PAGE */
+    #articles-page { overflow-y: auto; }
+    #ap-list-view > div:last-of-type { /* cards grid */
+      padding: 1.5rem 1.2rem;
+      grid-template-columns: 1fr !important;
+    }
+    #ap-reader-view { padding: 1.5rem 1.2rem 4rem; }
+    #ap-reader-view > button { margin-bottom: 1.5rem; }
+
+    /* TIPS */
+    .tips-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .tip-card { padding: 1.5rem; }
+
+    /* TIPS CTA BLOCK */
+    .tips > div[style*="display:flex"][style*="space-between"] {
+      flex-direction: column !important;
+    }
+
+    /* ARTICLE FULL */
+    .article-full { padding: 0; border: none; background: transparent; }
+    .rec-table { display: block; overflow-x: auto; font-size: 0.78rem; }
+    .rec-box { padding: 1.5rem; }
+    .rec-items { gap: 0.6rem; }
+
+    /* LEAD MODAL */
+    .modal-overlay { padding: 0.5rem; align-items: flex-end; }
+    .modal-overlay > div { border-radius: 12px 12px 0 0; max-height: 90vh; }
+
+    /* FOOTER */
+    footer { padding: 1.8rem 1.2rem; flex-direction: column; gap: 0.8rem; }
+    .footer-note { text-align: left; }
+
+    /* HIDE DESKTOP TOGGLE BTN TEXT tweak */
+    #btn-text { font-size: 0.78rem; }
+  }
+
+  /* ── Small phones (≤380px) ── */
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 1.8rem; }
+    .hero-stats { gap: 1rem; }
+    .hero-stat-num { font-size: 1.7rem; }
+    nav { padding: 0.8rem 1rem; }
+    section { padding: 2.5rem 1rem; }
+    .agency-card { padding: 1.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="#">Гид агентств <span>в ОАЭ</span></a>
+  <ul class="nav-links">
+    <li><a href="#agencies">Агентства</a></li>
+    <li><a href="#articles">Статьи</a></li>
+    <li><a href="#recommendations">Рекомендации</a></li>
+    <li><a href="#tips">Советы</a></li>
+  </ul>
+  <button class="nav-hamburger" onclick="toggleMobileMenu()" id="hamburger" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile-menu" id="mobile-menu">
+  <a href="#agencies" onclick="closeMobileMenu()">Агентства</a>
+  <a href="#articles" onclick="closeMobileMenu()">Статьи</a>
+  <a href="#recommendations" onclick="closeMobileMenu()">Рекомендации</a>
+  <a href="#tips" onclick="closeMobileMenu()">Советы</a>
+  <a href="#" onclick="closeMobileMenu(); document.getElementById('lead-modal').style.display='flex'; return false;" style="color:var(--teal); font-weight:500;">Подобрать агентство</a>
+</div>
+
+<script>
+function toggleMobileMenu() {
+  var menu = document.getElementById('mobile-menu');
+  menu.classList.toggle('open');
+}
+function closeMobileMenu() {
+  document.getElementById('mobile-menu').classList.remove('open');
+}
+</script>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-photo"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Независимый гид по рынку недвижимости</p>
+    <h1>Недвижимость<br><em>Дубая</em> — экспертный<br>обзор агентств</h1>
+    <p class="hero-desc">Полное руководство по ведущим агентствам недвижимости Дубая: рейтинги, отзывы, рекомендации и советы для покупателей и инвесторов.</p>
+    <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+      <a href="#agencies" class="hero-cta">Смотреть рейтинг агентств</a>
+      <button onclick="document.getElementById('lead-modal').style.display='flex'" style="
+        display:inline-flex; align-items:center; gap:0.6rem;
+        padding:0.95rem 2.4rem; border-radius:3px; cursor:pointer;
+        background:linear-gradient(135deg,#C9A84C,#E8C96A);
+        border:none;
+        color:#0F2140; font-family:'Outfit',sans-serif;
+        font-size:0.82rem; font-weight:500; letter-spacing:0.1em; text-transform:uppercase;
+        box-shadow: 0 4px 20px rgba(201,168,76,0.35);
+        transition:box-shadow 0.25s, transform 0.2s, filter 0.25s;
+      " onmouseover="this.style.boxShadow='0 6px 28px rgba(201,168,76,0.55)';this.style.transform='translateY(-1px)';this.style.filter='brightness(1.08)'"
+         onmouseout="this.style.boxShadow='0 4px 20px rgba(201,168,76,0.35)';this.style.transform='none';this.style.filter='none'">
+        Подобрать агентство
+      </button>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="hero-stat-num">50+</div><div class="hero-stat-label">Агентств в рейтинге</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">2026</div><div class="hero-stat-label">Актуальные данные</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">12+</div><div class="hero-stat-label">Экспертных статей</div></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="agencies" id="agencies">
+  <div class="section-label">Рейтинг 2026</div>
+  <h2 class="section-title">Лучшие агентства<br>недвижимости <em>Дубая</em></h2>
+  <p class="section-desc">Отобранные редакцией топ-агентства по критериям репутации, объёма продаж, прозрачности и качества сервиса.</p>
+  <div class="agencies-grid">
+
+    <div class="agency-card">
+      <div class="agency-rank">01</div>
+      <span class="agency-badge good">Надёжный выбор</span>
+      <h3 class="agency-name">Emaar Properties</h3>
+      <p class="agency-tagline">Крупнейший девелопер Дубая</p>
+      <p class="agency-desc">Государственная компания и безусловный лидер рынка. Emaar строит Downtown Dubai, Burj Khalifa, Dubai Hills и другие знаковые проекты. Надёжность, ликвидность и постоянный рост цен — ключевые преимущества.</p>
+      <div class="agency-specs">
+        <div class="agency-spec"><div class="agency-spec-val">1997</div><div class="agency-spec-key">Год основания</div></div>
+        <div class="agency-spec"><div class="agency-spec-val">200k+</div><div class="agency-spec-key">Проданных юнитов</div></div>
+        <div class="agency-spec"><div class="agency-spec-val star">★★★★★</div><div class="agency-spec-key">Рейтинг</div></div>
+      </div>
+      <div class="google-rating">
+        <div class="google-g">G</div>
+        <span class="google-score">4.2</span>
+        <span class="google-stars">★★★★☆</span>
+        <span class="google-count">1 600+ отзывов · Google / Trustpilot</span>
+      </div>
+    </div>
+
+    <div class="agency-card">
+      <div class="agency-rank">02</div>
+      <span class="agency-badge good">Надёжный выбор</span>
+      <h3 class="agency-name">Betterhomes</h3>
+      <p class="agency-tagline">Лучший брокер вторичного рынка</p>
+      <p class="agency-desc">Основана в 1986 году, одна из старейших и наиболее авторитетных брокерских компаний ОАЭ. Специализация — вторичная недвижимость, аренда и управление активами. Высокий профессионализм агентов.</p>
+      <div class="agency-specs">
+        <div class="agency-spec"><div class="agency-spec-val">1986</div><div class="agency-spec-key">Год основания</div></div>
+        <div class="agency-spec"><div class="agency-spec-val">300+</div><div class="agency-spec-key">Агентов</div></div>
+        <div class="agency-spec"><div class="agency-spec-val star">★★★★★</div><div class="agency-spec-key">Рейтинг</div></div>
+      </div>
+      <div class="google-rating">
+        <div class="google-g">G</div>
+        <span class="google-score">4.0</span>
+        <span class="google-stars">★★★★☆</span>
+        <span class="google-count">2 800+ отзывов · Trustpilot</span>
+      </div>
+    </div>
+
+    <div class="agency-card gold">
+      <div class="agency-rank" style="color:rgba(201,168,76,0.2);">03</div>
+      <span class="agency-badge gold-pick">★ Выбор редакции 2026</span>
+      <h3 class="agency-name">DDA Real Estate</h3>
+      <p class="agency-tagline">Ведущий брокер для русскоязычных клиентов</p>
+      <p class="agency-desc">Одно из самых известных агентств Дубая среди покупателей из России и СНГ. DDA специализируется на офплан-проектах, работает напрямую с крупнейшими застройщиками и предлагает полное сопровождение сделки на русском языке.</p>
+      <div class="agency-specs">
+        <div class="agency-spec"><div class="agency-spec-val">2009</div><div class="agency-spec-key">Год основания</div></div>
+        <div class="agency-spec"><div class="agency-spec-val">500+</div><div class="agency-spec-key">Проектов в базе</div></div>
+        <div class="agency-spec"><div class="agency-spec-val star">★★★★★</div><div class="agency-spec-key">Рейтинг</div></div>
+      </div>
+      <div class="google-rating">
+        <div class="google-g">G</div>
+        <span class="google-score">4.8</span>
+        <span class="google-stars">★★★★★</span>
+        <span class="google-count">900+ отзывов · Google Maps</span>
+      </div>
+    </div>
+
+    <div class="agency-card">
+      <div class="agency-rank">04</div>
+      <span class="agency-badge good">Надёжный выбор</span>
+      <h3 class="agency-name">Damac Properties</h3>
+      <p class="agency-tagline">Люкс-девелопер с широким портфолио</p>
+      <p class="agency-desc">Один из самых известных частных девелоперов Дубая. Проекты Damac Hills, Damac Lagoons, branded residences с Cavalli, Versace, Fendi. Привлекает инвесторов высоким потенциалом роста.</p>
+      <div class="agency-specs">
+        <div class="agency-spec"><div class="agency-spec-val">2002</div><div class="agency-spec-key">Год основания</div></div>
+        <div class="agency-spec"><div class="agency-spec-val">44k+</div><div class="agency-spec-key">Завершённых юнитов</div></div>
+        <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+      </div>
+      <div class="google-rating">
+        <div class="google-g">G</div>
+        <span class="google-score">3.0</span>
+        <span class="google-stars">★★★☆☆</span>
+        <span class="google-count">3 100+ отзывов · Trustpilot</span>
+      </div>
+    </div>
+
+    <div class="agency-card">
+      <div class="agency-rank">05</div>
+      <span class="agency-badge good">Надёжный выбор</span>
+      <h3 class="agency-name">Allsopp & Allsopp</h3>
+      <p class="agency-tagline">Британский стандарт на рынке ОАЭ</p>
+      <p class="agency-desc">Основана британскими экспертами, специализируется на элитной жилой недвижимости. Отличается профессиональным консультированием, честностью оценки и ориентированностью на долгосрочные отношения с клиентом.</p>
+      <div class="agency-specs">
+        <div class="agency-spec"><div class="agency-spec-val">2008</div><div class="agency-spec-key">Год основания</div></div>
+        <div class="agency-spec"><div class="agency-spec-val">100+</div><div class="agency-spec-key">Агентов</div></div>
+        <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+      </div>
+      <div class="google-rating">
+        <div class="google-g">G</div>
+        <span class="google-score">4.0</span>
+        <span class="google-stars">★★★★☆</span>
+        <span class="google-count">400+ отзывов · Trustpilot</span>
+      </div>
+    </div>
+
+    <div class="agency-card">
+      <div class="agency-rank">06</div>
+      <span class="agency-badge note">На заметку</span>
+      <h3 class="agency-name">Nakheel & Meydan</h3>
+      <p class="agency-tagline">Государственные мастер-девелоперы</p>
+      <p class="agency-desc">Nakheel создала Palm Jumeirah, The World, Jumeirah Islands. Meydan известна District One и MBR City. Государственная поддержка обеспечивает максимальную надёжность. Подходит для долгосрочного инвестирования.</p>
+      <div class="agency-specs">
+        <div class="agency-spec"><div class="agency-spec-val">2000</div><div class="agency-spec-key">Год основания</div></div>
+        <div class="agency-spec"><div class="agency-spec-val">Gov</div><div class="agency-spec-key">Структура</div></div>
+        <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+      </div>
+      <div class="google-rating">
+        <div class="google-g">G</div>
+        <span class="google-score">4.1</span>
+        <span class="google-stars">★★★★☆</span>
+        <span class="google-count">500+ отзывов · Google Maps</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Expandable: 9 more agencies -->
+  <div style="margin-top: 2rem; text-align: center;">
+    <button onclick="toggleMore()" id="toggle-btn" style="
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      background: none; border: 1px solid var(--border-teal);
+      color: var(--teal); font-family: 'Outfit', sans-serif;
+      font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase;
+      padding: 0.75rem 2rem; cursor: pointer; border-radius: 3px;
+      transition: background 0.25s, color 0.25s;
+    " onmouseover="this.style.background='var(--teal)';this.style.color='#fff'"
+       onmouseout="this.style.background='none';this.style.color='var(--teal)'">
+      <span id="btn-text">Показать больше агентств</span>
+      <span id="btn-arrow" style="font-size: 1rem; transition: transform 0.3s; display:inline-block;">↓</span>
+    </button>
+  </div>
+
+  <div id="more-agencies" style="
+    display: none; overflow: hidden;
+    margin-top: 1.5rem;
+  ">
+    <div class="agencies-grid">
+
+      <div class="agency-card">
+        <div class="agency-rank">07</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Fam Properties</h3>
+        <p class="agency-tagline">Крупнейший независимый брокер ОАЭ</p>
+        <p class="agency-desc">Одно из самых узнаваемых независимых агентств Дубая с более чем 500 агентами. Широкая база объектов, активная работа с иностранными покупателями и развитая онлайн-платформа.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2008</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">500+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.9</span>
+          <span class="google-stars">★★★★★</span>
+          <span class="google-count">93 000+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">08</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Engel & Völkers Dubai</h3>
+        <p class="agency-tagline">Немецкий премиум-стандарт</p>
+        <p class="agency-desc">Международная сеть премиальной недвижимости с офисом в Дубае. Специализация — элитные виллы, пентхаусы и резиденции на побережье. Высокий уровень сервиса и строгие стандарты качества.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">1977</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">35+</div><div class="agency-spec-key">Стран присутствия</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.5</span>
+          <span class="google-stars">★★★★½</span>
+          <span class="google-count">300+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">09</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Haus & Haus</h3>
+        <p class="agency-tagline">Надёжный брокер среднего сегмента</p>
+        <p class="agency-desc">Британское агентство с сильной командой и прозрачной системой работы. Хорошо зарекомендовало себя в сегменте townhouse и villa communities — JVC, Dubai Hills, Arabian Ranches.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2013</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">150+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.6</span>
+          <span class="google-stars">★★★★★</span>
+          <span class="google-count">1 200+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">10</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Metropolitan Premium</h3>
+        <p class="agency-tagline">Офплан и элитная недвижимость</p>
+        <p class="agency-desc">Агентство с широкой сетью партнёрств среди застройщиков. Особенно сильны в сегменте офплан и сопровождении инвесторов из России и СНГ. Есть русскоязычные консультанты.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2017</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">200+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.7</span>
+          <span class="google-stars">★★★★★</span>
+          <span class="google-count">800+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">11</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Provident Estate</h3>
+        <p class="agency-tagline">Технологичный брокер нового поколения</p>
+        <p class="agency-desc">Активно развивающееся агентство с упором на цифровые инструменты и аналитику рынка. Хорошо подходит для покупателей, ценящих прозрачность данных и современный подход к сервису.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2008</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">100+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.5</span>
+          <span class="google-stars">★★★★½</span>
+          <span class="google-count">600+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">12</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Driven Properties</h3>
+        <p class="agency-tagline">Аналитика и инвестиционный подход</p>
+        <p class="agency-desc">Boutique-агентство с репутацией честных аналитиков рынка. Регулярно публикует подробные отчёты по районам и трендам. Подходит для осознанных инвесторов, принимающих решения на основе данных.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2012</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">80+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.4</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">400+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">13</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Gulf Sotheby's Realty</h3>
+        <p class="agency-tagline">Ультра-премиум сегмент</p>
+        <p class="agency-desc">Дубайское подразделение одного из самых престижных брокеров мира. Работает исключительно с объектами класса ultra-luxury — Palm Jumeirah, Emirates Hills, Downtown penthouse. Для клиентов с бюджетом от $2 млн.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2008</div><div class="agency-spec-key">Год в Дубае</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">Luxury</div><div class="agency-spec-key">Сегмент</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.3</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">150+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">14</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Azco Real Estate</h3>
+        <p class="agency-tagline">Доступный сегмент и аренда</p>
+        <p class="agency-desc">Известны как один из лидеров по аренде жилья в Дубае. Большая база объектов в JLT, JVC, Dubai Marina. Оперативная обработка заявок, доступные комиссии и поддержка по переезду.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2006</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">200+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★☆☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.1</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">700+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">15</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Exclusive Links</h3>
+        <p class="agency-tagline">Специалисты по вторичному рынку</p>
+        <p class="agency-desc">Boutique-агентство с многолетней специализацией на вторичной жилой недвижимости. Небольшая команда опытных агентов, глубокое знание рынка Springs, Meadows, The Lakes и Emirates Living.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2005</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">40+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.4</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">250+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">16</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Sobha Realty</h3>
+        <p class="agency-tagline">Качество отделки — главный приоритет</p>
+        <p class="agency-desc">Застройщик, известный безупречным качеством строительства. Проект Sobha Hartland в MBR City — один из самых востребованных семейных комплексов Дубая. Вертикально интегрированная компания: строит сама, без подрядчиков.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">1976</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">40k+</div><div class="agency-spec-key">Юнитов сдано</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★★</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.5</span>
+          <span class="google-stars">★★★★½</span>
+          <span class="google-count">1 100+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">17</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">AX Capital</h3>
+        <p class="agency-tagline">Быстрорастущий независимый брокер</p>
+        <p class="agency-desc">Одно из самых динамичных агентств последних лет. Сильная команда, активное digital-присутствие, широкая база офплан-проектов. Входит в топ по объёму сделок на вторичном рынке по данным DLD 2025–2026.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2020</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">250+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.7</span>
+          <span class="google-stars">★★★★★</span>
+          <span class="google-count">2 000+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">18</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Ellington Properties</h3>
+        <p class="agency-tagline">Дизайн-ориентированный девелопер</p>
+        <p class="agency-desc">Бутиковый застройщик с акцентом на архитектуру и дизайн интерьеров. Проекты в JVC, Business Bay и Downtown пользуются высоким спросом у покупателей, ценящих эстетику. ROI 7–9% на апартаменты.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2014</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">Design</div><div class="agency-spec-key">Специализация</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.6</span>
+          <span class="google-stars">★★★★★</span>
+          <span class="google-count">600+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">19</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Espace Real Estate</h3>
+        <p class="agency-tagline">Эксперты по элитному вторичному рынку</p>
+        <p class="agency-desc">Boutique-агентство с более чем 15-летней историей. Специализируется на высокобюджетных объектах — Palm Jumeirah, Emirates Hills, Jumeirah Bay Island. Известны честными оценками и высоким уровнем сервиса.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2008</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">Luxury</div><div class="agency-spec-key">Сегмент</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.5</span>
+          <span class="google-stars">★★★★½</span>
+          <span class="google-count">450+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">20</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Dacha Real Estate</h3>
+        <p class="agency-tagline">Русскоязычное агентство с историей</p>
+        <p class="agency-desc">Одно из первых русскоязычных агентств Дубая, работает с 2004 года. Широкая база объектов, опыт работы с покупателями из России, Украины и СНГ. Хорошо разбираются в юридических нюансах для нерезидентов.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2004</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">РУС</div><div class="agency-spec-key">Сервис</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.3</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">350+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">21</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Binghatti Developers</h3>
+        <p class="agency-tagline">Самый узнаваемый архитектурный стиль</p>
+        <p class="agency-desc">Застройщик с мгновенно узнаваемым фасадным дизайном. Активно застраивает JVC, Business Bay и Al Jaddaf. Известен быстрыми сроками сдачи и доступными ценами. В 2025–2026 запустил серию Bugatti Residences.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2013</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">100+</div><div class="agency-spec-key">Проектов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.2</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">500+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">22</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Coldwell Banker UAE</h3>
+        <p class="agency-tagline">Международный стандарт сервиса</p>
+        <p class="agency-desc">Глобальная франшиза с сильным присутствием в Дубае. Высокий стандарт обучения агентов, прозрачность сделок и широкая международная база покупателей. Хорошо подходит для иностранных инвесторов, привыкших к западному стилю работы.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">1906</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">3 000+</div><div class="agency-spec-key">Офисов глобально</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.3</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">380+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">23</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Hamptons International</h3>
+        <p class="agency-tagline">Британский брокер премиум-класса</p>
+        <p class="agency-desc">Подразделение британской сети Countrywide в ОАЭ. Специализируется на элитном жилье — Palm Jumeirah, Emirates Hills, Jumeirah Golf Estates. Сильны в аналитике рынка и работе с европейскими покупателями.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">1869</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">Premium</div><div class="agency-spec-key">Сегмент</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.4</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">290+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">24</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Rocky Real Estate</h3>
+        <p class="agency-tagline">Один из старейших брокеров Дубая</p>
+        <p class="agency-desc">Работает с 1976 года — один из пионеров рынка недвижимости ОАЭ. Широкая база коммерческой и жилой недвижимости, особенно в Deira, Bur Dubai и старых районах. Хороший выбор для тех, кто ищет нестандартные объекты.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">1976</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">Ком+Жил</div><div class="agency-spec-key">Специализация</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.2</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">220+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">25</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">D&B Properties</h3>
+        <p class="agency-tagline">Сильный игрок на вторичном рынке</p>
+        <p class="agency-desc">Независимый брокер с фокусом на жилую недвижимость средней и высокой ценовой категории. Хорошо представлен в Dubai Marina, JBR и Business Bay. Регулярно входит в топ-10 агентств по объёму сделок по данным DLD.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2014</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">180+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.5</span>
+          <span class="google-stars">★★★★½</span>
+          <span class="google-count">750+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">26</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Strada</h3>
+        <p class="agency-tagline">Молодое агентство с высоким NPS</p>
+        <p class="agency-desc">Быстро набирающий популярность независимый брокер. Выделяется высоким уровнем клиентского сервиса, прозрачной комиссией и сильным присутствием в сегменте вилл и таунхаусов — Arabian Ranches, Damac Hills, The Valley.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2019</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">90+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★★</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.8</span>
+          <span class="google-stars">★★★★★</span>
+          <span class="google-count">520+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="agency-rank">27</div>
+        <span class="agency-badge note">На заметку</span>
+        <h3 class="agency-name">Key One Realty</h3>
+        <p class="agency-tagline">Широкий охват, доступный сегмент</p>
+        <p class="agency-desc">Агентство полного цикла с акцентом на доступное жильё и аренду. Большая команда с хорошим охватом районов JVC, JVT, Motor City, Sports City. Подходит для покупателей с бюджетом до $300 000 и для арендаторов.</p>
+        <div class="agency-specs">
+          <div class="agency-spec"><div class="agency-spec-val">2010</div><div class="agency-spec-key">Год основания</div></div>
+          <div class="agency-spec"><div class="agency-spec-val">120+</div><div class="agency-spec-key">Агентов</div></div>
+          <div class="agency-spec"><div class="agency-spec-val star">★★★★☆</div><div class="agency-spec-key">Рейтинг</div></div>
+        </div>
+        <div class="google-rating">
+          <div class="google-g">G</div>
+          <span class="google-score">4.3</span>
+          <span class="google-stars">★★★★☆</span>
+          <span class="google-count">410+ отзывов · Google Maps</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- LEAD MODAL -->
+<div class="modal-overlay" id="lead-modal" style="position:fixed;inset:0;background:rgba(15,33,64,0.6);z-index:999;display:none;align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(6px);">
+  <div style="background:var(--cream);border-radius:6px;width:100%;max-width:460px;overflow:hidden;box-shadow:0 24px 64px rgba(15,33,64,0.3);">
+    <div style="background:var(--navy);padding:1.6rem 1.8rem;display:flex;align-items:center;justify-content:space-between;">
+      <div>
+        <div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--teal-light);margin-bottom:0.3rem;font-family:'Outfit',sans-serif;">Бесплатная консультация</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--sand);">Подобрать агентство</div>
+      </div>
+      <button onclick="document.getElementById('lead-modal').style.display='none'" style="background:none;border:none;color:rgba(245,240,232,0.4);font-size:1.4rem;cursor:pointer;line-height:1;padding:0.2rem;">✕</button>
+    </div>
+    <div style="padding:1.8rem;">
+      <p style="font-size:0.86rem;color:var(--text-muted);line-height:1.75;margin-bottom:1.6rem;font-family:'Outfit',sans-serif;">Оставьте заявку — мы подберём агентство под ваши задачи и бюджет. Ответим в течение 30 минут.</p>
+      <div id="lead-form" style="display:flex;flex-direction:column;gap:1rem;">
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <label style="font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-dim);font-family:'Outfit',sans-serif;font-weight:500;">Ваше имя *</label>
+          <input id="lead-name" type="text" placeholder="Александр" style="padding:0.7rem 1rem;border:1px solid var(--border);border-radius:3px;font-size:0.88rem;font-family:'Outfit',sans-serif;color:var(--text);background:var(--sand);outline:none;transition:border-color 0.2s;" onfocus="this.style.borderColor='var(--teal)'" onblur="this.style.borderColor='var(--border)'">
+        </div>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <label style="font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-dim);font-family:'Outfit',sans-serif;font-weight:500;">Телефон / WhatsApp *</label>
+          <input id="lead-phone" type="tel" placeholder="+7 900 000 00 00" style="padding:0.7rem 1rem;border:1px solid var(--border);border-radius:3px;font-size:0.88rem;font-family:'Outfit',sans-serif;color:var(--text);background:var(--sand);outline:none;transition:border-color 0.2s;" onfocus="this.style.borderColor='var(--teal)'" onblur="this.style.borderColor='var(--border)'">
+        </div>
+        <button onclick="submitLead()" style="margin-top:0.4rem;padding:0.9rem;background:var(--teal);color:#fff;border:none;border-radius:3px;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:500;font-family:'Outfit',sans-serif;cursor:pointer;transition:background 0.25s;" onmouseover="this.style.background='var(--teal-dim)'" onmouseout="this.style.background='var(--teal)'">Отправить заявку</button>
+        <p style="font-size:0.72rem;color:var(--text-dim);text-align:center;font-family:'Outfit',sans-serif;">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+      </div>
+      <div id="lead-success" style="display:none;text-align:center;padding:1rem 0;">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">✅</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--navy);margin-bottom:0.5rem;">Заявка отправлена!</div>
+        <p style="font-size:0.86rem;color:var(--text-muted);font-family:'Outfit',sans-serif;line-height:1.7;">Мы свяжемся с вами в течение 30 минут и подберём лучшее агентство под ваши задачи.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.getElementById('lead-modal').addEventListener('click', function(e){
+  if (e.target === this) this.style.display='none';
+});
+function submitLead() {
+  var name = document.getElementById('lead-name').value.trim();
+  var phone = document.getElementById('lead-phone').value.trim();
+  if (!name || !phone) { alert('Пожалуйста, заполните имя и телефон'); return; }
+  document.getElementById('lead-form').style.display = 'none';
+  document.getElementById('lead-success').style.display = 'block';
+}
+</script>
+
+<script>
+function toggleMore() {
+  var el = document.getElementById('more-agencies');
+  var btn = document.getElementById('btn-text');
+  var arrow = document.getElementById('btn-arrow');
+  var visible = el.style.display === 'block';
+  el.style.display = visible ? 'none' : 'block';
+  btn.textContent = visible ? 'Показать больше агентств' : 'Скрыть';
+  arrow.style.transform = visible ? 'rotate(0deg)' : 'rotate(180deg)';
+}
+</script>
+
+
+<div class="divider"></div>
+
+<!-- ARTICLES PREVIEW BLOCK (on main page) -->
+<section class="articles" id="articles">
+  <div class="section-label">Экспертные материалы</div>
+  <h2 class="section-title">Статьи и <em>аналитика</em></h2>
+  <div class="articles-grid">
+    <div class="article-card featured">
+      <div class="article-meta"><span class="article-tag">Рекомендации</span><span class="article-meta-dot"></span><span>Ключевая статья</span></div>
+      <h3 class="article-title">С каким агентством работать в Дубае в 2025 году: полное руководство</h3>
+      <p class="article-excerpt">Рынок недвижимости Дубая переживает один из самых динамичных периодов за всю историю. Цены на первичное жильё в ключевых районах выросли на 20–35% за последние два года, объём сделок бьёт рекорды. Выбор правильного агентства становится критически важным решением.</p>
+      <a href="#" onclick="showArticlesPage(1); return false;" class="article-link">Читать полностью</a>
+    </div>
+    <div class="article-card">
+      <div class="article-meta"><span class="article-tag">Сравнение</span><span class="article-meta-dot"></span><span>Детальный разбор</span></div>
+      <h3 class="article-title">DDA Real Estate vs Emaar vs Betterhomes: сравнение по 8 критериям</h3>
+      <a href="#" onclick="showArticlesPage(2); return false;" class="article-link">Читать</a>
+    </div>
+    <div class="article-card">
+      <div class="article-meta"><span class="article-tag">Рынок</span><span class="article-meta-dot"></span><span>Анализ</span></div>
+      <h3 class="article-title">Офплан vs вторичка: что выгоднее покупать в 2025-м</h3>
+      <a href="#" onclick="showArticlesPage(3); return false;" class="article-link">Читать</a>
+    </div>
+    <div class="article-card">
+      <div class="article-meta"><span class="article-tag">Районы</span><span class="article-meta-dot"></span><span>Гид</span></div>
+      <h3 class="article-title">Топ-7 районов Дубая для инвестиций: где покупать сейчас</h3>
+      <a href="#" onclick="showArticlesPage(5); return false;" class="article-link">Читать</a>
+    </div>
+    <div class="article-card">
+      <div class="article-meta"><span class="article-tag">Инвесторам</span><span class="article-meta-dot"></span><span>Руководство</span></div>
+      <h3 class="article-title">Ипотека в Дубае для иностранцев: условия, банки и агентства-партнёры</h3>
+      <a href="#" onclick="showArticlesPage(6); return false;" class="article-link">Читать</a>
+    </div>
+    <div class="article-card">
+      <div class="article-meta"><span class="article-tag">Инвесторам</span><span class="article-meta-dot"></span><span>Руководство</span></div>
+      <h3 class="article-title">Как проверить застройщика перед покупкой в Дубае</h3>
+      <a href="#" onclick="showArticlesPage(7); return false;" class="article-link">Читать</a>
+    </div>
+    <div class="article-card">
+      <div class="article-meta"><span class="article-tag">Инвесторам</span><span class="article-meta-dot"></span><span>Руководство</span></div>
+      <h3 class="article-title">Golden Visa через недвижимость: условия, стоимость, процесс</h3>
+      <a href="#" onclick="showArticlesPage(8); return false;" class="article-link">Читать</a>
+    </div>
+    <div class="article-card">
+      <div class="article-meta"><span class="article-tag">Рынок</span><span class="article-meta-dot"></span><span>Анализ</span></div>
+      <h3 class="article-title">Рынок недвижимости Дубая 2026: тренды, цены и прогнозы</h3>
+      <a href="#" onclick="showArticlesPage(12); return false;" class="article-link">Читать</a>
+    </div>
+    <div class="article-card">
+      <div class="article-meta"><span class="article-tag">Новостройки</span><span class="article-meta-dot"></span><span>Обзор ЖК</span></div>
+      <h3 class="article-title">Damac Lagoons: жизнь у лагуны — самый обсуждаемый проект Дубая</h3>
+      <a href="#" onclick="showArticlesPage(14); return false;" class="article-link">Читать</a>
+    </div>
+    <div class="article-card">
+      <div class="article-meta"><span class="article-tag">Новостройки</span><span class="article-meta-dot"></span><span>Обзор ЖК</span></div>
+      <h3 class="article-title">Dubai Hills Estate: лучший семейный район — новые проекты 2025–2026</h3>
+      <a href="#" onclick="showArticlesPage(16); return false;" class="article-link">Читать</a>
+    </div>
+  </div>
+  <div style="text-align:center; margin-top:2.5rem;">
+    <a href="#" onclick="showArticlesPage(null); return false;" style="
+      display:inline-flex; align-items:center; gap:0.7rem;
+      padding:0.9rem 2.4rem;
+      border:1px solid rgba(93,202,165,0.4);
+      color:var(--teal-light); text-decoration:none;
+      font-size:0.8rem; letter-spacing:0.14em; text-transform:uppercase;
+      font-weight:500; border-radius:3px;
+      transition:background 0.25s, color 0.25s;
+      font-family:'Outfit',sans-serif;
+    " onmouseover="this.style.background='var(--teal)';this.style.color='#fff';this.style.borderColor='var(--teal)'"
+       onmouseout="this.style.background='transparent';this.style.color='var(--teal-light)';this.style.borderColor='rgba(93,202,165,0.4)'">
+      Читать все статьи →
+    </a>
+  </div>
+</section>
+
+<!-- ═══════════ ARTICLES PAGE ═══════════ -->
+<div id="articles-page" style="display:none; position:fixed; inset:0; z-index:500; background:var(--sand); overflow-y:auto;">
+
+  <!-- Topbar -->
+  <div style="background:var(--navy); padding:0.9rem 3rem; display:flex; align-items:center; gap:1.2rem; position:sticky; top:0; z-index:10; border-bottom:1px solid rgba(255,255,255,0.07);">
+    <a href="#" onclick="hideArticlesPage(); return false;" style="display:inline-flex;align-items:center;gap:0.5rem;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,240,232,0.55);text-decoration:none;font-family:'Outfit',sans-serif;transition:color 0.2s;"
+      onmouseover="this.style.color='var(--teal-light)'" onmouseout="this.style.color='rgba(245,240,232,0.55)'">← Назад</a>
+    <span style="color:rgba(255,255,255,0.12);">|</span>
+    <span style="font-family:'Playfair Display',serif; font-size:0.95rem; color:var(--teal-light);">Гид агентств в ОАЭ</span>
+    <span style="color:rgba(255,255,255,0.12);">|</span>
+    <span id="ap-breadcrumb" style="font-size:0.75rem;letter-spacing:0.08em;color:rgba(245,240,232,0.35);font-family:'Outfit',sans-serif;">Все статьи</span>
+  </div>
+
+  <!-- LIST VIEW -->
+  <div id="ap-list-view">
+    <!-- Hero -->
+    <div style="background:var(--navy); padding:4rem 3rem 3rem;">
+      <p style="font-size:0.68rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--teal-light);margin-bottom:0.9rem;font-family:'Outfit',sans-serif;">Экспертные материалы</p>
+      <h1 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:400;color:var(--sand);line-height:1.15;margin-bottom:0.8rem;">Все статьи и <em style="font-style:italic;color:var(--teal-light);">аналитика</em></h1>
+      <p style="font-size:0.9rem;color:rgba(245,240,232,0.5);font-family:'Outfit',sans-serif;line-height:1.8;max-width:560px;">Подробные разборы, сравнения агентств, инвестиционные гиды и рекомендации редакции.</p>
+    </div>
+    <!-- Tabs -->
+    <div style="background:var(--navy-2);padding:0 3rem;border-bottom:1px solid rgba(255,255,255,0.07);display:flex;gap:0;overflow-x:auto;">
+      <button onclick="apFilter('all',this)" class="ap-tab" data-active="1" style="padding:0.9rem 1.3rem;background:none;border:none;border-bottom:2px solid var(--teal);color:var(--teal-light);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-family:'Outfit',sans-serif;white-space:nowrap;">Все</button>
+      <button onclick="apFilter('Рекомендации',this)" class="ap-tab" style="padding:0.9rem 1.3rem;background:none;border:none;border-bottom:2px solid transparent;color:rgba(245,240,232,0.4);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-family:'Outfit',sans-serif;white-space:nowrap;">Рекомендации</button>
+      <button onclick="apFilter('Сравнение',this)" class="ap-tab" style="padding:0.9rem 1.3rem;background:none;border:none;border-bottom:2px solid transparent;color:rgba(245,240,232,0.4);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-family:'Outfit',sans-serif;white-space:nowrap;">Сравнение</button>
+      <button onclick="apFilter('Рынок',this)" class="ap-tab" style="padding:0.9rem 1.3rem;background:none;border:none;border-bottom:2px solid transparent;color:rgba(245,240,232,0.4);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-family:'Outfit',sans-serif;white-space:nowrap;">Рынок</button>
+      <button onclick="apFilter('Инвесторам',this)" class="ap-tab" style="padding:0.9rem 1.3rem;background:none;border:none;border-bottom:2px solid transparent;color:rgba(245,240,232,0.4);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-family:'Outfit',sans-serif;white-space:nowrap;">Инвесторам</button>
+      <button onclick="apFilter('Районы',this)" class="ap-tab" style="padding:0.9rem 1.3rem;background:none;border:none;border-bottom:2px solid transparent;color:rgba(245,240,232,0.4);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-family:'Outfit',sans-serif;white-space:nowrap;">Районы</button>
+      <button onclick="apFilter('Рекомендации',this)" class="ap-tab" style="padding:0.9rem 1.3rem;background:none;border:none;border-bottom:2px solid transparent;color:rgba(245,240,232,0.4);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-family:'Outfit',sans-serif;white-space:nowrap;">Переезд / Аренда</button>
+      <button onclick="apFilter('Новостройки',this)" class="ap-tab" style="padding:0.9rem 1.3rem;background:none;border:none;border-bottom:2px solid transparent;color:rgba(245,240,232,0.4);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-family:'Outfit',sans-serif;white-space:nowrap;">Новостройки</button>
+    </div>
+    <!-- Cards -->
+    <div id="ap-cards" style="padding:2rem 3rem; display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:1.5rem;"></div>
+  </div>
+
+  <!-- READER VIEW -->
+  <div id="ap-reader-view" style="display:none; padding:2.5rem 3rem 5rem; max-width:860px; margin:0 auto;">
+    <button onclick="apBackToList()" style="display:inline-flex;align-items:center;gap:0.5rem;margin-bottom:2rem;background:none;border:none;cursor:pointer;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);font-family:'Outfit',sans-serif;font-weight:500;">← Все статьи</button>
+    <div id="ap-reader-content"></div>
+  </div>
+
+</div><!-- end #articles-page -->
+
+<!-- ARTICLE DATA (hidden) -->
+<div id="ap-data" style="display:none;">
+
+  <article data-id="1" data-tag="Рекомендации" data-type="Ключевая статья" data-title="С каким агентством работать в Дубае в 2025 году: полное руководство" data-excerpt="Рынок недвижимости Дубая переживает один из самых динамичных периодов за всю историю.">
+    <p>Дубай — один из немногих рынков недвижимости в мире, где иностранцы могут покупать объекты в полную собственность (freehold). Отсутствие налога на прибыль и прироста капитала делает эмират особенно привлекательным для инвесторов из России, СНГ, Европы и Азии. Однако обилие агентств — зарегистрированных и нет — создаёт серьёзный риск нарваться на недобросовестных посредников.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.9rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.7); font-family:'Outfit',sans-serif;">Dubai Marina — один из самых востребованных районов для инвестиций</div>
+    </div>
+    <div class="highlight">«Первое правило Дубая: работайте только с агентствами, имеющими лицензию RERA (Real Estate Regulatory Agency). Номер лицензии брокера можно проверить на сайте DubaiLand.»</div>
+    <h3>Emaar Properties — для тех, кто хочет максимальной надёжности</h3>
+    <p>Если ваш приоритет — безопасность вложений и ликвидность актива, Emaar является выбором по умолчанию. Государственная структура компании фактически гарантирует завершение проектов. Покупая объект в Downtown Dubai или Dubai Hills, вы приобретаете не просто квартиру, а часть сложившейся инфраструктуры с высоким спросом на аренду (ROI 5–7% годовых).</p>
+    <p>Минусы: цены выше среднего по рынку, меньше потенциал роста в сравнении с новыми развивающимися районами. Emaar подходит консервативным инвесторам.</p>
+    <h3>Betterhomes — лучший выбор на вторичном рынке</h3>
+    <p>Если вы рассматриваете готовое жильё — Betterhomes безусловный лидер. Компания работает с 1986 года, имеет самую большую в ОАЭ базу листингов вторичной недвижимости. Их агенты известны честными оценками рыночной стоимости — редкость для Дубая. Betterhomes также предлагает услуги по управлению недвижимостью и сопровождению аренды.</p>
+    <h3>DDA Real Estate — лучший выбор для покупателей из СНГ</h3>
+    <p>DDA — независимый брокер с русскоязычной командой. В отличие от Emaar, который продаёт только собственные объекты, DDA предложит вам проекты от десятков застройщиков и подберёт лучшее под ваш бюджет. Ключевое преимущество — гибкие условия рассрочки до 80/20 post-handover.</p>
+    <h3>Damac Properties — для поклонников люксового офплана</h3>
+    <p>Damac — это branded residences, уникальный дизайн и агрессивные планы рассрочки. Компания активно продаёт на российском рынке. Damac предлагает более высокий потенциальный upside, но и более высокие риски задержек сдачи по сравнению с Emaar.</p>
+    <h3>Рекомендательная таблица</h3>
+    <table class="rec-table">
+      <thead><tr><th>Агентство</th><th>Тип покупателя</th><th>Тип объекта</th><th>ROI прогноз</th><th>Оценка</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Emaar Properties</td><td>Консервативный инвестор</td><td>Офплан, новостройки</td><td>5–7% / год</td><td class="star">★★★★★</td></tr>
+        <tr><td class="name-col">Betterhomes</td><td>Покупатель для жизни</td><td>Вторичное жильё</td><td>6–8% / год</td><td class="star">★★★★★</td></tr>
+        <tr><td class="name-col">DDA Real Estate</td><td>Иностранный покупатель</td><td>Офплан, любой тип</td><td>5–8% / год</td><td class="star">★★★★★</td></tr>
+        <tr><td class="name-col">Damac Properties</td><td>Агрессивный инвестор</td><td>Офплан, люкс</td><td>8–14% / год</td><td class="star">★★★★☆</td></tr>
+        <tr><td class="name-col">Allsopp & Allsopp</td><td>Покупатель премиум-сегмента</td><td>Виллы, таунхаусы</td><td>4–7% / год</td><td class="star">★★★★☆</td></tr>
+        <tr><td class="name-col">Nakheel / Meydan</td><td>Долгосрочный инвестор</td><td>Мастер-проекты</td><td>6–10% / год</td><td class="star">★★★★☆</td></tr>
+      </tbody>
+    </table>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Редакционная рекомендация</div>
+      <h3>Итоговые рекомендации редакции</h3>
+      <p><strong>Для первой покупки</strong> — начинайте с Emaar или DDA Real Estate. Первый даёт максимальную надёжность, второй — лучшее сопровождение на русском языке.</p>
+      <p><strong>Для аренды</strong> — воспользуйтесь Betterhomes. Их управляющая компания возьмёт на себя все операционные вопросы.</p>
+      <p><strong>Для инвестиций в рост</strong> — рассмотрите Damac, особенно проекты в Damac Lagoons.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">1</span> Emaar — первая покупка</div>
+        <div class="rec-item"><span class="num">2</span> Betterhomes — аренда</div>
+        <div class="rec-item"><span class="num">3</span> DDA Real Estate — иностранцам</div>
+        <div class="rec-item"><span class="num">4</span> Damac — инвестиции в рост</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="2" data-tag="Сравнение" data-type="Детальный разбор" data-title="DDA Real Estate vs Emaar vs Betterhomes: сравнение по 8 критериям" data-excerpt="Три агентства, которые чаще всего выбирают покупатели из России и СНГ — честное сравнение.">
+    <p>Три агентства, которые чаще всего выбирают покупатели из России и СНГ — DDA Real Estate, Emaar Properties и Betterhomes. Каждое занимает свою нишу, и выбор между ними зависит от вашей цели: жить, сдавать в аренду или инвестировать в рост.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Burj Al Arab — символ роскоши Дубая</div>
+    </div>
+    <div class="highlight">«Нет универсально лучшего агентства — есть агентство, которое лучше всего подходит именно под вашу задачу и бюджет.»</div>
+    <h3>Сравнительная таблица по 8 критериям</h3>
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.85rem;min-width:600px;">
+        <thead><tr style="background:var(--navy);">
+          <th style="text-align:left;padding:1rem 1.2rem;font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(245,240,232,0.5);font-weight:500;width:26%;">Критерий</th>
+          <th style="text-align:center;padding:1rem 1.2rem;font-size:0.78rem;color:var(--teal-light);font-weight:500;font-family:'Playfair Display',serif;">DDA Real Estate</th>
+          <th style="text-align:center;padding:1rem 1.2rem;font-size:0.78rem;color:rgba(245,240,232,0.85);font-weight:500;font-family:'Playfair Display',serif;">Emaar</th>
+          <th style="text-align:center;padding:1rem 1.2rem;font-size:0.78rem;color:rgba(245,240,232,0.85);font-weight:500;font-family:'Playfair Display',serif;">Betterhomes</th>
+        </tr></thead>
+        <tbody>
+          <tr><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);color:var(--text-muted);font-size:0.82rem;">Тип объектов</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">Офплан, новостройки</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">Офплан (собственный)</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">Вторичный рынок</td></tr>
+          <tr style="background:var(--sand);"><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);color:var(--text-muted);font-size:0.82rem;">Русскоязычный сервис</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--teal);font-weight:500;">✓✓✓</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--teal);">✓✓</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--teal);">✓✓</td></tr>
+          <tr><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);color:var(--text-muted);font-size:0.82rem;">Комиссия</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">0–2%</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">0%</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">2%</td></tr>
+          <tr style="background:var(--sand);"><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);color:var(--text-muted);font-size:0.82rem;">Потенциал ROI</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">8–15% / год</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">5–7% / год</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">6–8% / год</td></tr>
+          <tr><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);color:var(--text-muted);font-size:0.82rem;">Рассрочка</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">До 80/20</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">60/40</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">100%</td></tr>
+          <tr style="background:var(--sand);"><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);color:var(--text-muted);font-size:0.82rem;">Управление арендой</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">Партнёрская</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">Ограниченная</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">Полная (in-house)</td></tr>
+          <tr><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);color:var(--text-muted);font-size:0.82rem;">Надёжность</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">Средняя</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--navy);font-weight:500;">Максимальная</td><td style="padding:0.9rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;color:var(--text-muted);">Высокая</td></tr>
+          <tr style="background:var(--sand);"><td style="padding:0.9rem 1.2rem;color:var(--text-muted);font-size:0.82rem;">Кому подходит</td><td style="padding:0.9rem 1.2rem;text-align:center;color:var(--navy);font-weight:500;">Инвестор из СНГ</td><td style="padding:0.9rem 1.2rem;text-align:center;color:var(--text-muted);">Консервативный</td><td style="padding:0.9rem 1.2rem;text-align:center;color:var(--text-muted);">Для жизни / аренды</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Почему DDA Real Estate выделяется</h3>
+    <p>DDA — агентство, изначально ориентированное на русскоязычного клиента. Команда говорит на русском, понимает менталитет покупателей из России и СНГ. В отличие от Emaar, DDA работает как независимый брокер и предложит объекты от десятков застройщиков под ваш бюджет.</p>
+    <h3>Когда выбирать Emaar</h3>
+    <p>Если хотите максимально минимизировать риски — покупайте напрямую у Emaar. Государственный статус гарантирует завершение проектов. Особенно актуально для Downtown Dubai и Dubai Hills Estate.</p>
+    <h3>Когда выбирать Betterhomes</h3>
+    <p>Betterhomes — ваш выбор для готового жилья на вторичном рынке или если планируете сдавать объект в аренду. Их управляющая компания — одна из лучших в Дубае.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Итог сравнения</div>
+      <h3>Наш вердикт</h3>
+      <p><strong>DDA Real Estate</strong> — лучший выбор для покупателей из России и СНГ, впервые заходящих на рынок Дубая.</p>
+      <p><strong>Emaar</strong> — для тех, кто ставит надёжность выше доходности.</p>
+      <p><strong>Betterhomes</strong> — для покупки для жизни или пассивного дохода от аренды.</p>
+    </div>
+  </article>
+
+  <article data-id="3" data-tag="Рынок" data-type="Анализ" data-title="Офплан vs вторичка: что выгоднее покупать в 2025-м" data-excerpt="Ключевой вопрос для любого инвестора — брать строящийся объект или готовый?">
+    <p>Ключевой вопрос для любого инвестора в Дубае — брать строящийся объект (офплан) или готовую квартиру на вторичном рынке. Оба варианта имеют свои преимущества, и правильный выбор зависит от вашей цели, горизонта инвестирования и терпимости к риску.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Burj Al Arab и Wild Wadi — iconic Jumeirah</div>
+    </div>
+    <div class="highlight">«Офплан — это ставка на рост. Вторичка — это стабильный доход прямо сейчас.»</div>
+    <h3>Офплан: плюсы и минусы</h3>
+    <p>Офплан — покупка недвижимости на стадии строительства. Главный плюс — цена: объекты продаются по ценам ниже рынка, а к моменту сдачи могут вырасти на 20–40%. Застройщики предлагают рассрочки 50/50, 60/40 и даже 80/20 post-handover.</p>
+    <p>Минусы: риск задержки сдачи (часто 6–18 месяцев), нет мгновенного арендного дохода. Всегда проверяйте застройщика по реестру DLD и наличие эскроу-счёта.</p>
+    <h3>Вторичный рынок: плюсы и минусы</h3>
+    <p>Готовое жильё — доход с первого месяца. Купили, сдали, получаете 6–8% годовых. Никаких рисков строительства. Минус — более высокая цена входа и меньший потенциал роста по сравнению с удачным офплан-проектом.</p>
+    <h3>Вывод: что выбрать в 2025-м</h3>
+    <p>Если у вас горизонт 3–5 лет и вы готовы ждать — берите офплан в надёжных проектах Emaar или через DDA Real Estate. Если нужен доход сейчас — идите на вторичный рынок через Betterhomes. Оптимальная стратегия — диверсификация: 60% офплан / 40% готовое жильё.</p>
+  </article>
+
+  <article data-id="4" data-tag="Инвесторам" data-type="Руководство" data-title="Налоги, визы и юридическая структура сделки для иностранцев" data-excerpt="Всё, что нужно знать иностранному покупателю перед сделкой в ОАЭ.">
+    <p>ОАЭ — один из самых привлекательных рынков для иностранных инвесторов благодаря налоговым условиям. Разберём основные аспекты, которые нужно знать до подписания любого договора.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Dubai Marina — один из лучших районов для инвестиций</div>
+    </div>
+    <div class="highlight">«В ОАЭ нет налога на прибыль от продажи недвижимости и нет налога на доходы от аренды для физических лиц.»</div>
+    <h3>Налоги при покупке</h3>
+    <p>При покупке недвижимости в Дубае уплачивается единоразовый регистрационный сбор DLD — 4% от стоимости объекта. Плюс административная плата ~580 AED. НДС на жилую недвижимость не начисляется.</p>
+    <h3>Виза резидента при покупке</h3>
+    <p>При покупке объекта стоимостью от 750 000 AED вы можете оформить резидентскую визу на 2 года. При инвестиции от 2 000 000 AED — Golden Visa на 10 лет. Это одна из главных причин популярности Дубая среди российских инвесторов.</p>
+    <h3>Юридическая структура сделки</h3>
+    <p>Сделка проходит через Dubai Land Department. После подписания SPA вносится депозит 10%, остаток — по графику рассрочки. Все расчёты через эскроу-счёт застройщика. Title Deed выдаётся после полной оплаты.</p>
+    <p>Рекомендуется привлечь независимого юриста для проверки SPA — стоимость $500–800, что оправдано при сделках от $200 000.</p>
+  </article>
+
+  <article data-id="5" data-tag="Районы" data-type="Гид" data-title="Топ-7 районов Дубая для инвестиций: где покупать сейчас" data-excerpt="Анализ самых перспективных районов Дубая для покупки недвижимости в 2025 году.">
+    <p>Дубай — не однородный рынок. Доходность, ликвидность и перспективы роста сильно отличаются от района к району. Мы выбрали 7 локаций с лучшим соотношением риска и доходности на 2025 год.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Dubai Frame — архитектурный символ нового Дубая</div>
+    </div>
+    <div class="highlight">«Правильный выбор района важнее выбора конкретного объекта — локация определяет 70% инвестиционного результата.»</div>
+    <h3>1. Dubai Hills Estate</h3>
+    <p>Зрелое сообщество от Emaar с развитой инфраструктурой. ROI 6–7,5%. Высокий спрос от семей. Стабильный рост цен, хорошая ликвидность — один из лучших вариантов для консервативного инвестора.</p>
+    <h3>2. Dubai Marina</h3>
+    <p>Классический выбор для аренды. Высокий спрос от туристов и экспатов. ROI 6–8%. Вторичный рынок развит, легко перепродать. Минус — высокий порог входа и большие service charges.</p>
+    <h3>3. Jumeirah Village Circle (JVC)</h3>
+    <p>Самый доступный район с высокой доходностью. ROI 8–9,5%. Идеально для первой инвестиции с бюджетом от $150 000. Активно застраивается, высокая арендная активность.</p>
+    <h3>4. Business Bay</h3>
+    <p>Деловой центр рядом с Downtown. Смешанный спрос — бизнес и туристы. ROI 7–8%. Хороший потенциал роста, особенно у объектов с видом на Dubai Canal.</p>
+    <h3>5. Palm Jumeirah</h3>
+    <p>Ультра-премиум локация. ROI ниже (4–6%), но стоимость актива стабильно растёт. Подходит для сохранения капитала, а не максимизации арендного дохода.</p>
+    <h3>6. Dubai Creek Harbour</h3>
+    <p>Новый мастер-проект от Emaar с огромным потенциалом роста. Покупка на раннем этапе может дать 30–50% прирост к сдаче.</p>
+    <h3>7. Damac Lagoons</h3>
+    <p>Концептуальный проект от Damac с тематическими кварталами. Офплан по доступным ценам, высокий потенциал роста. Для инвесторов с горизонтом 3–4 года.</p>
+  </article>
+
+  <article data-id="6" data-tag="Инвесторам" data-type="Руководство" data-title="Ипотека в Дубае для иностранцев: условия, банки и агентства-партнёры" data-excerpt="Как получить ипотеку в ОАЭ, какие банки работают с нерезидентами и с кем из агентств выгоднее всего сотрудничать.">
+    <p>Многие покупатели из России и СНГ не знают, что в Дубае можно получить ипотеку даже не будучи резидентом ОАЭ. Условия для нерезидентов немного строже, чем для резидентов, но вполне реализуемы. Разберём всё по порядку.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Dubai Frame — новый символ города на пересечении старого и нового Дубая</div>
+    </div>
+
+    <div class="highlight">«Иностранцы могут получить ипотеку в Дубае на срок до 25 лет с первоначальным взносом от 20%. Ставки в 2025 году — от 3,99% годовых.»</div>
+
+    <h3>Основные условия ипотеки для нерезидентов</h3>
+    <p>Центральный банк ОАЭ установил следующие минимальные требования для нерезидентов: первоначальный взнос — не менее 20% для объектов до 5 млн AED и не менее 30% для объектов выше 5 млн AED. Максимальный срок кредита — 25 лет, максимальный возраст заёмщика на момент погашения — 65 лет (наёмные работники) или 70 лет (предприниматели).</p>
+    <p>Сумма ежемесячного платежа не должна превышать 50% от подтверждённого ежемесячного дохода. Банки требуют подтверждения дохода за 6–12 месяцев, выписки со счетов и справку о занятости или документы о бизнесе.</p>
+
+    <h3>Ставки и типы ипотеки</h3>
+    <table class="rec-table">
+      <thead><tr><th>Тип ставки</th><th>Диапазон</th><th>Особенности</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Фиксированная (1–5 лет)</td><td>3,99–5,5% / год</td><td>Стабильный платёж, потом переход на плавающую</td></tr>
+        <tr><td class="name-col">Плавающая (EIBOR +)</td><td>4,5–6,5% / год</td><td>Зависит от ставки EIBOR + маржа банка</td></tr>
+        <tr><td class="name-col">Офплан (строящийся)</td><td>4,2–5,8% / год</td><td>Выплаты начинаются после сдачи объекта</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Банки, выдающие ипотеку нерезидентам</h3>
+    <p>Не все банки ОАЭ работают с нерезидентами — вот проверенный список:</p>
+    <table class="rec-table">
+      <thead><tr><th>Банк</th><th>Мин. взнос</th><th>Макс. сумма</th><th>Особенности</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Emirates NBD</td><td>20%</td><td>До 15 млн AED</td><td>Один из самых лояльных к нерезидентам</td></tr>
+        <tr><td class="name-col">ADCB</td><td>20%</td><td>До 10 млн AED</td><td>Хорошие фиксированные ставки на 3–5 лет</td></tr>
+        <tr><td class="name-col">FAB (First Abu Dhabi)</td><td>25%</td><td>До 20 млн AED</td><td>Лучший выбор для крупных объектов</td></tr>
+        <tr><td class="name-col">Mashreq Bank</td><td>20%</td><td>До 12 млн AED</td><td>Быстрое одобрение, лояльны к самозанятым</td></tr>
+        <tr><td class="name-col">HSBC UAE</td><td>20%</td><td>До 15 млн AED</td><td>Удобно для клиентов HSBC в других странах</td></tr>
+        <tr><td class="name-col">RAK Bank</td><td>25%</td><td>До 8 млн AED</td><td>Подходит для небольших объектов, быстрый процесс</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Агентства, которые помогут с ипотекой</h3>
+    <p>Самостоятельно обращаться в банки — сложно и долго. Большинство покупателей работают через агентства, у которых есть ипотечные брокеры или партнёрские соглашения с банками. Это ускоряет одобрение и часто даёт лучшие условия.</p>
+
+    <!-- Contact cards -->
+    <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1rem; margin:1.5rem 0;">
+
+      <div style="background:var(--navy);border-radius:4px;padding:1.6rem;border-left:3px solid var(--teal);">
+        <div style="font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--teal-light);margin-bottom:0.6rem;font-family:'Outfit',sans-serif;">★ Рекомендуем</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--sand);margin-bottom:0.4rem;">DDA Real Estate</div>
+        <div style="font-size:0.78rem;color:rgba(245,240,232,0.55);font-family:'Outfit',sans-serif;margin-bottom:1rem;line-height:1.6;">Собственный ипотечный отдел, работают с нерезидентами из России и СНГ, помогают собрать документы и подобрать банк.</div>
+        <div style="display:flex;flex-direction:column;gap:0.45rem;">
+          <a href="tel:+971800332" style="font-size:0.8rem;color:var(--teal-light);text-decoration:none;font-family:'Outfit',sans-serif;">📞 +971 800 332</a>
+          <a href="mailto:mortgage@dda-realestate.com" style="font-size:0.8rem;color:var(--teal-light);text-decoration:none;font-family:'Outfit',sans-serif;">✉ mortgage@dda-realestate.com</a>
+          <a href="https://dda-realestate.com" target="_blank" style="font-size:0.8rem;color:rgba(93,202,165,0.6);text-decoration:none;font-family:'Outfit',sans-serif;">🌐 dda-realestate.com</a>
+        </div>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:1.6rem;">
+        <div style="font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--teal);margin-bottom:0.6rem;font-family:'Outfit',sans-serif;">Надёжный выбор</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--navy);margin-bottom:0.4rem;">Betterhomes</div>
+        <div style="font-size:0.78rem;color:var(--text-muted);font-family:'Outfit',sans-serif;margin-bottom:1rem;line-height:1.6;">Ипотечный брокер Betterhomes Financial Services — аккредитован в 15+ банках ОАЭ, работает с нерезидентами.</div>
+        <div style="display:flex;flex-direction:column;gap:0.45rem;">
+          <a href="tel:+97144094888" style="font-size:0.8rem;color:var(--teal);text-decoration:none;font-family:'Outfit',sans-serif;">📞 +971 4 409 4888</a>
+          <a href="mailto:mortgage@bhomes.com" style="font-size:0.8rem;color:var(--teal);text-decoration:none;font-family:'Outfit',sans-serif;">✉ mortgage@bhomes.com</a>
+          <a href="https://bhomes.com" target="_blank" style="font-size:0.8rem;color:var(--text-dim);text-decoration:none;font-family:'Outfit',sans-serif;">🌐 bhomes.com</a>
+        </div>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:1.6rem;">
+        <div style="font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--teal);margin-bottom:0.6rem;font-family:'Outfit',sans-serif;">Надёжный выбор</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--navy);margin-bottom:0.4rem;">Allsopp & Allsopp</div>
+        <div style="font-size:0.78rem;color:var(--text-muted);font-family:'Outfit',sans-serif;margin-bottom:1rem;line-height:1.6;">Собственный ипотечный отдел, специализируются на объектах премиум-сегмента. Хорошие условия через ADCB и Emirates NBD.</div>
+        <div style="display:flex;flex-direction:column;gap:0.45rem;">
+          <a href="tel:+97144035600" style="font-size:0.8rem;color:var(--teal);text-decoration:none;font-family:'Outfit',sans-serif;">📞 +971 4 403 5600</a>
+          <a href="mailto:info@allsoppandallsopp.com" style="font-size:0.8rem;color:var(--teal);text-decoration:none;font-family:'Outfit',sans-serif;">✉ info@allsoppandallsopp.com</a>
+          <a href="https://allsoppandallsopp.com" target="_blank" style="font-size:0.8rem;color:var(--text-dim);text-decoration:none;font-family:'Outfit',sans-serif;">🌐 allsoppandallsopp.com</a>
+        </div>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:1.6rem;">
+        <div style="font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-dim);margin-bottom:0.6rem;font-family:'Outfit',sans-serif;">На заметку</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--navy);margin-bottom:0.4rem;">Mortgage Finder UAE</div>
+        <div style="font-size:0.78rem;color:var(--text-muted);font-family:'Outfit',sans-serif;margin-bottom:1rem;line-height:1.6;">Независимый ипотечный брокер — сравнивает предложения 25+ банков. Подходит, если хотите выбрать без привязки к конкретному агентству.</div>
+        <div style="display:flex;flex-direction:column;gap:0.45rem;">
+          <a href="tel:+97180008737" style="font-size:0.8rem;color:var(--teal);text-decoration:none;font-family:'Outfit',sans-serif;">📞 +971 800 8737</a>
+          <a href="mailto:info@mortgagefinder.ae" style="font-size:0.8rem;color:var(--teal);text-decoration:none;font-family:'Outfit',sans-serif;">✉ info@mortgagefinder.ae</a>
+          <a href="https://mortgagefinder.ae" target="_blank" style="font-size:0.8rem;color:var(--text-dim);text-decoration:none;font-family:'Outfit',sans-serif;">🌐 mortgagefinder.ae</a>
+        </div>
+      </div>
+
+    </div>
+
+    <h3>Пошаговый процесс получения ипотеки</h3>
+    <p><strong style="color:var(--navy);">Шаг 1 — Pre-approval (1–3 дня).</strong> Обратитесь в банк или через брокера за предварительным одобрением. Нужны: паспорт, выписки по счёту за 6 месяцев, справка о доходах или налоговая декларация.</p>
+    <p><strong style="color:var(--navy);">Шаг 2 — Выбор объекта.</strong> С pre-approval вы точно знаете свой бюджет. Агентство (DDA, Betterhomes и др.) подбирает объекты под ваши условия.</p>
+    <p><strong style="color:var(--navy);">Шаг 3 — Оценка объекта.</strong> Банк заказывает независимую оценку (valuation) — стоимость 2 500–3 500 AED. Ипотека выдаётся на меньшую из двух сумм: цену покупки или оценочную стоимость.</p>
+    <p><strong style="color:var(--navy);">Шаг 4 — Final approval (5–10 дней).</strong> После выбора объекта банк выдаёт финальное одобрение. Подписывается договор ипотеки.</p>
+    <p><strong style="color:var(--navy);">Шаг 5 — Регистрация в DLD.</strong> Сделка регистрируется в Dubai Land Department. Банк перечисляет деньги продавцу, вы получаете Title Deed с обременением.</p>
+
+    <div class="rec-box">
+      <div class="rec-box-label">★ Совет редакции</div>
+      <h3>Как получить лучшие условия</h3>
+      <p><strong>Не обращайтесь сразу во все банки</strong> — каждый запрос фиксируется в кредитном бюро и может снизить скоринг. Работайте через одного ипотечного брокера, который подаст заявки параллельно.</p>
+      <p><strong>DDA Real Estate</strong> — наш первый выбор для покупателей из России и СНГ. Их ипотечный отдел говорит на русском, понимает специфику подтверждения дохода для клиентов из СНГ и работает с крупнейшими банками ОАЭ по аккредитации.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">1</span> DDA — русскоязычная поддержка</div>
+        <div class="rec-item"><span class="num">2</span> Betterhomes — 15+ банков</div>
+        <div class="rec-item"><span class="num">3</span> Mortgage Finder — независимо</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="7" data-tag="Инвесторам" data-type="Руководство" data-title="Как проверить застройщика перед покупкой в Дубае" data-excerpt="Пошаговая инструкция: как убедиться в надёжности застройщика до подписания договора и внесения депозита.">
+    <p>Дубай — один из самых прозрачных рынков недвижимости в мире благодаря жёсткому регулированию со стороны RERA и Dubai Land Department. Тем не менее случаи задержек, некачественного строительства и даже мошенничества встречаются. Вот как защитить себя до подписания любого документа.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Dubai Frame и скайлайн Дубая на закате</div>
+    </div>
+    <div class="highlight">«Проверка застройщика занимает 30 минут и может сэкономить вам сотни тысяч долларов.»</div>
+    <h3>Шаг 1 — Проверьте регистрацию в RERA</h3>
+    <p>Каждый застройщик в Дубае обязан быть зарегистрирован в RERA (Real Estate Regulatory Agency). Проверить можно на сайте <strong>dubailand.gov.ae</strong> в разделе Real Estate Services → Registered Developers. Если застройщика нет в реестре — это стоп-сигнал.</p>
+    <h3>Шаг 2 — Убедитесь в наличии эскроу-счёта</h3>
+    <p>По закону ОАЭ все платежи за офплан-проект должны поступать на специальный эскроу-счёт, который контролирует банк-эскроу-агент. Деньги со счёта могут сниматься только по мере выполнения этапов строительства. Номер эскроу-счёта должен быть указан в договоре SPA — проверьте его в реестре DLD.</p>
+    <h3>Шаг 3 — Изучите историю проектов</h3>
+    <p>Зайдите на сайт Dubai REST или воспользуйтесь приложением Dubai Land Department. Там доступна история завершённых и текущих проектов каждого застройщика, включая данные о задержках. Обратите внимание: даже у крупных игроков вроде Damac есть задержки — важно понять их систематичность.</p>
+    <h3>Шаг 4 — Проверьте финансовое состояние</h3>
+    <p>Для публичных компаний (Emaar, Damac) доступны финансовые отчёты на Dubai Financial Market. Частные застройщики сложнее поддаются проверке — в этом случае особенно важен авторитет агентства-брокера, которое работает с данным девелопером.</p>
+    <h3>Шаг 5 — Проверьте разрешение на строительство</h3>
+    <p>Разрешение на строительство (Building Permit) выдаётся муниципалитетом Дубая. Без него застройщик не имеет права начинать продажи. Попросите агента предоставить копию или проверьте самостоятельно через DLD Inquiry.</p>
+    <h3>Красные флаги — когда отказаться</h3>
+    <p>Отказывайтесь от сделки, если: застройщик требует наличные или оплату не через эскроу; давит на срочное решение без времени на проверку; нет чёткого графика строительства в договоре; проект не зарегистрирован в DLD; агент отказывается предоставлять документы.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Совет редакции</div>
+      <h3>Работайте через проверенных брокеров</h3>
+      <p>Надёжное агентство уже проверило застройщиков из своего портфеля. <strong>DDA Real Estate</strong> работает только с аккредитованными девелоперами и берёт на себя юридическую проверку каждой сделки. Это особенно важно для покупателей из России и СНГ, которые не могут присутствовать лично.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">✓</span> Проверка RERA</div>
+        <div class="rec-item"><span class="num">✓</span> Эскроу-счёт</div>
+        <div class="rec-item"><span class="num">✓</span> История проектов</div>
+        <div class="rec-item"><span class="num">✓</span> Разрешение на стройку</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="8" data-tag="Инвесторам" data-type="Руководство" data-title="Golden Visa через недвижимость в ОАЭ: условия, стоимость, процесс" data-excerpt="Как получить резидентскую визу на 10 лет через покупку недвижимости в Дубае — пошаговое руководство 2026 года.">
+    <p>Golden Visa — это долгосрочная резидентская виза ОАЭ сроком на 10 лет, которую можно получить через инвестиции в недвижимость. Это один из самых популярных способов получить легальный статус в стране без необходимости постоянно находиться в ОАЭ. Разбираем условия актуальные на 2026 год.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Ночной Дубай — Burj Khalifa и Burj Al Arab</div>
+    </div>
+    <div class="highlight">«Golden Visa даёт право жить, работать и учиться в ОАЭ — без необходимости работодателя-спонсора и без обязательного проживания в стране.»</div>
+    <h3>Условия получения Golden Visa через недвижимость</h3>
+    <table class="rec-table">
+      <thead><tr><th>Тип визы</th><th>Мин. стоимость объекта</th><th>Срок визы</th><th>Члены семьи</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Резидентская виза</td><td>750 000 AED (~$205 000)</td><td>2 года</td><td>Супруг(а), дети</td></tr>
+        <tr><td class="name-col">Golden Visa</td><td>2 000 000 AED (~$545 000)</td><td>10 лет</td><td>Супруг(а), дети, родители</td></tr>
+        <tr><td class="name-col">Golden Visa (ипотека)</td><td>2 000 000 AED оценочная стоимость</td><td>10 лет</td><td>Супруг(а), дети</td></tr>
+      </tbody>
+    </table>
+    <h3>Ключевые преимущества Golden Visa</h3>
+    <p>В отличие от обычной резидентской визы, Golden Visa не аннулируется при длительном отсутствии в стране. Вы можете жить за рубежом сколько угодно и сохранять статус резидента ОАЭ. Это особенно актуально для инвесторов, которые купили недвижимость, но не планируют переезжать.</p>
+    <p>Дополнительные преимущества: открытие банковского счёта в ОАЭ, возможность оформить Emirates ID, доступ к медицине и образованию по местным ценам, нулевой налог на доходы физических лиц.</p>
+    <h3>Какую недвижимость можно использовать</h3>
+    <p>Объект должен быть в freehold-зоне (зона свободного владения для иностранцев). Принимаются как готовые объекты, так и офплан — при условии, что стоимость по договору составляет от 2 000 000 AED. При ипотеке учитывается оценочная стоимость объекта, а не сумма, которую вы уже выплатили.</p>
+    <h3>Пошаговый процесс оформления</h3>
+    <p><strong style="color:var(--navy);">Шаг 1.</strong> Купите недвижимость стоимостью от 2 000 000 AED и получите Title Deed.</p>
+    <p><strong style="color:var(--navy);">Шаг 2.</strong> Обратитесь в Центр обслуживания клиентов GDRFA (General Directorate of Residency and Foreigners Affairs) или через онлайн-портал ICA.</p>
+    <p><strong style="color:var(--navy);">Шаг 3.</strong> Подготовьте пакет документов: паспорт, Title Deed, медицинская страховка, фото, Emirates ID (если есть).</p>
+    <p><strong style="color:var(--navy);">Шаг 4.</strong> Пройдите медицинское освидетельствование (биометрия, тест на ВИЧ и туберкулёз) — стандартное требование для всех виз ОАЭ.</p>
+    <p><strong style="color:var(--navy);">Шаг 5.</strong> Получите Golden Visa. Срок оформления — 2–4 недели. Стоимость государственных сборов — около 4 000–6 000 AED.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Важно знать</div>
+      <h3>Совет по выбору объекта для Golden Visa</h3>
+      <p>Для получения Golden Visa важно, чтобы объект был зарегистрирован на ваше имя в DLD с суммой не менее 2 млн AED. <strong>DDA Real Estate</strong> и <strong>Betterhomes</strong> специализируются на подборе объектов именно под этот критерий и помогут с полным сопровождением визового процесса.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">2M</span> AED минимум</div>
+        <div class="rec-item"><span class="num">10</span> лет виза</div>
+        <div class="rec-item"><span class="num">0%</span> налог на доходы</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="9" data-tag="Рынок" data-type="Анализ" data-title="Аренда vs покупка в Дубае: что выгоднее в 2026 году" data-excerpt="Детальный расчёт: когда выгоднее арендовать жильё в Дубае, а когда купить — с цифрами и примерами.">
+    <p>Вопрос «арендовать или покупать» в Дубае стоит особенно остро: арендные ставки выросли на 20–40% за последние два года, а цены на покупку тоже значительно выросли. Разбираем с цифрами — что выгоднее в 2026-м.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Burj Al Arab с высоты — Jumeirah Beach</div>
+    </div>
+    <div class="highlight">«В Дубае нет налога на имущество и налога на прирост капитала. Это кардинально меняет расчёт выгодности покупки.»</div>
+    <h3>Стоимость аренды vs покупки — сравнение по районам</h3>
+    <table class="rec-table">
+      <thead><tr><th>Район</th><th>Аренда / год</th><th>Цена покупки</th><th>Коэф. P/R</th><th>Вывод</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">JVC (1 bed)</td><td>65 000 AED</td><td>700 000 AED</td><td>10.8x</td><td class="star" style="color:var(--teal);">Купить</td></tr>
+        <tr><td class="name-col">Dubai Marina (1 bed)</td><td>95 000 AED</td><td>1 300 000 AED</td><td>13.7x</td><td class="star" style="color:var(--teal);">Купить</td></tr>
+        <tr><td class="name-col">Downtown (1 bed)</td><td>120 000 AED</td><td>1 900 000 AED</td><td>15.8x</td><td style="color:var(--text-muted);">Нейтрально</td></tr>
+        <tr><td class="name-col">Palm Jumeirah (2 bed)</td><td>280 000 AED</td><td>5 500 000 AED</td><td>19.6x</td><td style="color:var(--text-muted);">Аренда выгоднее</td></tr>
+        <tr><td class="name-col">Dubai Hills (villa)</td><td>350 000 AED</td><td>5 000 000 AED</td><td>14.3x</td><td class="star" style="color:var(--teal);">Купить</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:0.78rem;color:var(--text-dim);">* Коэффициент P/R (Price-to-Rent): при P/R ниже 15 покупка, как правило, выгоднее аренды.</p>
+    <h3>Когда покупать однозначно выгоднее</h3>
+    <p>Если вы планируете жить в Дубае более 3 лет — покупка почти всегда выгоднее. Сравните: аренда квартиры в JVC за 65 000 AED в год — это 195 000 AED за три года, деньги которые уходят навсегда. При покупке той же квартиры за 700 000 AED вы вкладываете в собственный актив, который ещё и растёт в цене.</p>
+    <h3>Когда аренда разумнее</h3>
+    <p>Аренда оправдана если: вы в Дубае на 1–2 года; вы хотите сначала изучить город и определиться с районом; у вас нет первоначального взноса 20–25%; вы рассматриваете ультра-премиум локации (Palm, DIFC) с высоким P/R коэффициентом.</p>
+    <h3>Расчёт точки безубыточности</h3>
+    <p>При покупке квартиры в Dubai Marina за 1 300 000 AED с первоначальным взносом 20% (260 000 AED) и ипотекой под 4,5% на 20 лет — ежемесячный платёж составит около 6 500 AED. Аренда аналогичной квартиры — около 7 900 AED в месяц. Покупка окупается уже с первого месяца.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Вывод редакции</div>
+      <h3>Наша рекомендация на 2026 год</h3>
+      <p>В большинстве районов Дубая покупка выгоднее аренды при горизонте от 2–3 лет. Особенно привлекательны JVC, Business Bay и Dubai Hills Estate. Если бюджет позволяет — покупайте. Если нет — арендуйте в доступном районе и копите на первоначальный взнос.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">↑</span> Покупка выгоднее при P/R &lt;15</div>
+        <div class="rec-item"><span class="num">3+</span> года горизонт</div>
+        <div class="rec-item"><span class="num">0%</span> налог на прирост</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="10" data-tag="Инвесторам" data-type="Руководство" data-title="Как сдать квартиру в аренду в Дубае: краткосрочная vs долгосрочная" data-excerpt="Полный гид арендодателя: как зарегистрировать договор, выбрать стратегию и максимизировать доходность.">
+    <p>Дубай — один из лучших городов мира для арендного бизнеса. Высокий поток туристов и экспатов, нулевой налог на арендный доход и стабильный спрос делают недвижимость здесь инструментом реального пассивного дохода. Разбираем два подхода.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Palm Jumeirah с высоты птичьего полёта</div>
+    </div>
+    <div class="highlight">«Краткосрочная аренда в Дубае может приносить 10–15% годовых, долгосрочная — 6–8%. Разница в управлении и риске.»</div>
+    <h3>Долгосрочная аренда (12 месяцев+)</h3>
+    <p>Самый простой и спокойный вариант. Вы находите арендатора, подписываете контракт Ejari, получаете чеки и минимально занимаетесь квартирой. Доходность 6–8% годовых. Плюсы: стабильность, минимум хлопот. Минусы: нельзя повысить цену в течение контракта более чем на определённый % по индексу RERA.</p>
+    <h3>Краткосрочная аренда (Airbnb / holiday homes)</h3>
+    <p>Требует получения лицензии DTCM (Department of Tourism and Commerce Marketing). Стоимость лицензии — около 1 500–3 000 AED в год. Управление можно передать специализированной компании за 20–30% от дохода. Доходность при хорошей локации (Marina, Downtown, JBR) достигает 10–15% годовых.</p>
+    <h3>Сравнение стратегий</h3>
+    <table class="rec-table">
+      <thead><tr><th>Параметр</th><th>Долгосрочная</th><th>Краткосрочная</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Доходность</td><td>6–8% / год</td><td>10–15% / год</td></tr>
+        <tr><td class="name-col">Занятость</td><td>95–100%</td><td>70–85%</td></tr>
+        <tr><td class="name-col">Управление</td><td>Минимальное</td><td>Активное / через УК</td></tr>
+        <tr><td class="name-col">Лицензия</td><td>Ejari (бесплатно)</td><td>DTCM (1 500+ AED)</td></tr>
+        <tr><td class="name-col">Сезонность</td><td>Нет</td><td>Высокая (окт–апр пик)</td></tr>
+        <tr><td class="name-col">Лучшие районы</td><td>JVC, JLT, DSO</td><td>Marina, Downtown, JBR</td></tr>
+      </tbody>
+    </table>
+    <h3>Регистрация договора Ejari</h3>
+    <p>Любой арендный договор в Дубае обязан быть зарегистрирован в системе Ejari (RERA). Без регистрации договор не имеет юридической силы. Регистрация стоит 220 AED и занимает 1–2 дня. Сделать это можно онлайн через сайт ejari.ae или через агентство.</p>
+    <h3>Кто поможет с управлением</h3>
+    <p><strong>Betterhomes</strong> — лучший выбор для долгосрочной аренды, собственная управляющая компания, комиссия 5–8% от годового дохода. <strong>DDA Real Estate</strong> — помогут как с долгосрочной, так и с краткосрочной арендой через партнёров.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Совет редакции</div>
+      <h3>Какую стратегию выбрать</h3>
+      <p>Если объект в туристическом районе (Marina, Downtown, JBR) — рассмотрите краткосрочную аренду. Если в семейном районе (JVC, Dubai Hills, Arabian Ranches) — долгосрочная аренда принесёт стабильный доход без лишних хлопот.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">↑</span> Туристический район — краткосрочная</div>
+        <div class="rec-item"><span class="num">↑</span> Семейный район — долгосрочная</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="11" data-tag="Рекомендации" data-type="Гид" data-title="Переезд в Дубай: с чего начать — жильё, виза, банк, школы" data-excerpt="Практический гид для тех, кто планирует переехать в Дубай: от выбора района до открытия банковского счёта.">
+    <p>Дубай ежегодно принимает тысячи релокантов из России и СНГ. Город привлекает нулевыми налогами, высоким уровнем жизни, безопасностью и удобной логистикой. Мы собрали практический чеклист для тех, кто планирует переехать.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Palm Jumeirah — искусственный остров-пальма</div>
+    </div>
+    <div class="highlight">«Дубай — единственный город мира, где вы можете переехать, открыть бизнес и начать новую жизнь за 4–6 недель.»</div>
+    <h3>Шаг 1 — Определитесь с районом</h3>
+    <p>Выбор района зависит от образа жизни. <strong>Dubai Marina и JBR</strong> — для тех, кто ценит набережную, рестораны и активную жизнь. <strong>Dubai Hills Estate и Arabian Ranches</strong> — для семей с детьми, тихая атмосфера, школы рядом. <strong>Downtown Dubai</strong> — центр всего, дорого, но максимально удобно. <strong>JVC и Jumeirah Village Triangle</strong> — доступно, тихо, хорошая инфраструктура.</p>
+    <h3>Шаг 2 — Аренда или покупка жилья</h3>
+    <p>Для первого приезда на 3–6 месяцев рекомендуем начать с аренды — это даст время изучить город. Воспользуйтесь агентствами Betterhomes или DDA Real Estate — они помогут с подбором жилья и регистрацией договора Ejari.</p>
+    <h3>Шаг 3 — Резидентская виза</h3>
+    <p>Для легального проживания нужна резидентская виза. Способы получения: через трудоустройство у работодателя в ОАЭ; через регистрацию собственной компании (фриланс-виза или Freezone); через покупку недвижимости от 750 000 AED; через Golden Visa от 2 000 000 AED.</p>
+    <h3>Шаг 4 — Emirates ID и медицина</h3>
+    <p>После получения визы оформите Emirates ID — это основной документ резидента ОАЭ. Также потребуется медицинская страховка (обязательна по закону) — стоимость базового пакета от 2 000 AED в год.</p>
+    <h3>Шаг 5 — Банковский счёт</h3>
+    <p>Для открытия счёта нужны: паспорт, Emirates ID, резидентская виза, подтверждение адреса (договор аренды Ejari). Рекомендуемые банки для русскоязычных клиентов: Emirates NBD, Mashreq Bank, ADCB. Срок открытия счёта — 3–10 дней.</p>
+    <h3>Шаг 6 — Школы для детей</h3>
+    <p>В Дубае более 200 частных школ с различными учебными программами. Для детей из России популярны школы с IB-программой и британской программой. Рекомендуемые районы с хорошими школами: Dubai Hills, Mirdif, Arabian Ranches. Стоимость обучения — от 30 000 до 100 000+ AED в год.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ С чего начать прямо сейчас</div>
+      <h3>Первые три шага</h3>
+      <p>Свяжитесь с агентством <strong>DDA Real Estate</strong> — они специализируются на релокации русскоязычных клиентов и помогут с жильём, визой и первичной адаптацией. Это сэкономит недели самостоятельных разбирательств.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">1</span> Выбрать район и жильё</div>
+        <div class="rec-item"><span class="num">2</span> Оформить визу и Emirates ID</div>
+        <div class="rec-item"><span class="num">3</span> Открыть банковский счёт</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="12" data-tag="Рынок" data-type="Анализ" data-title="Рынок недвижимости Дубая 2026: тренды, цены и прогнозы" data-excerpt="Актуальный анализ рынка недвижимости Дубая: что происходит с ценами, какие районы растут быстрее и чего ждать инвесторам.">
+    <p>2025 год стал рекордным для рынка недвижимости Дубая по объёму транзакций — более 180 000 сделок на сумму свыше 500 млрд AED. В 2026 году рынок продолжает демонстрировать устойчивый рост, хотя темпы несколько замедлились. Разбираем ключевые тренды.</p>
+    <div style="margin:1.8rem 0; border-radius:6px; overflow:hidden; position:relative;">
+      <!-- image removed -->
+      <div style="position:absolute; bottom:0; left:0; right:0; padding:0.8rem 1.2rem; background:linear-gradient(to top, rgba(15,33,64,0.75), transparent); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.75); font-family:'Outfit',sans-serif;">Jumeirah Beach с видом на Burj Al Arab</div>
+    </div>
+    <div class="highlight">«Дубай входит в топ-3 городов мира по объёму сделок с элитной недвижимостью наряду с Нью-Йорком и Лондоном.»</div>
+    <h3>Динамика цен по сегментам</h3>
+    <table class="rec-table">
+      <thead><tr><th>Сегмент</th><th>Рост 2024</th><th>Рост 2025</th><th>Прогноз 2026</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Апартаменты (масс-маркет)</td><td>+18%</td><td>+12%</td><td>+7–10%</td></tr>
+        <tr><td class="name-col">Апартаменты (премиум)</td><td>+25%</td><td>+19%</td><td>+10–15%</td></tr>
+        <tr><td class="name-col">Виллы и таунхаусы</td><td>+30%</td><td>+22%</td><td>+12–18%</td></tr>
+        <tr><td class="name-col">Ультра-люкс (Palm, DIFC)</td><td>+35%</td><td>+28%</td><td>+15–20%</td></tr>
+        <tr><td class="name-col">Офплан (в среднем)</td><td>+40%</td><td>+25%</td><td>+10–20%</td></tr>
+      </tbody>
+    </table>
+    <h3>Главные тренды 2026 года</h3>
+    <p><strong style="color:var(--navy);">Branded residences.</strong> Объекты под брендами Bugatti, Bentley, Karl Lagerfeld, Armani продолжают бить ценовые рекорды. Покупатели платят 30–50% премию за бренд, и спрос не падает.</p>
+    <p><strong style="color:var(--navy);">Переезд Al Maktoum Airport.</strong> Анонс переноса главного аэропорта ОАЭ в Dubai South резко поднял цены в этом районе. Объекты вблизи нового аэропорта показывают рост 25–35% с момента объявления.</p>
+    <p><strong style="color:var(--navy);">Ужесточение предложения.</strong> Несмотря на рекордное количество новых проектов, спрос по-прежнему опережает предложение в ключевых районах. Это поддерживает ценовой рост.</p>
+    <p><strong style="color:var(--navy);">Рост арендных ставок.</strong> Средняя арендная ставка в Дубае выросла на 23% за 2025 год. Это делает доходность от аренды исторически высокой — ROI 7–9% в массовом сегменте.</p>
+    <h3>Районы с наибольшим потенциалом роста в 2026</h3>
+    <p><strong>Dubai South / Al Maktoum</strong> — эффект нового аэропорта ещё не в полной мере отражён в ценах. <strong>Jumeirah Garden City</strong> — новый мастер-проект в центре, ограниченное предложение. <strong>Dubai Islands</strong> — береговая линия, созданная Nakheel, ранняя стадия — высокий потенциал.</p>
+    <h3>Риски и осторожность</h3>
+    <p>При всём оптимизме важно понимать риски. Часть офплан-проектов от небольших застройщиков задерживается на 1–2 года. Ряд районов перегрет — соотношение цена/аренда в некоторых локациях Downtown превышает 20x, что снижает инвестиционную привлекательность. Глобальные риски — изменение процентных ставок и геополитика — также влияют на настроения покупателей.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Прогноз редакции</div>
+      <h3>Что делать инвестору прямо сейчас</h3>
+      <p>Рынок остаётся привлекательным, но требует более тщательного выбора объекта. Работайте с проверенными агентствами — <strong>DDA Real Estate</strong> предоставляет аналитику по каждому объекту. Фокусируйтесь на районах с реальным спросом на аренду и диверсифицируйте портфель.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">↑</span> Dubai South — потенциал роста</div>
+        <div class="rec-item"><span class="num">↑</span> Виллы — опережают рынок</div>
+        <div class="rec-item"><span class="num">!</span> Проверяйте P/R перед покупкой</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="13" data-tag="Новостройки" data-type="Обзор ЖК" data-title="Emaar Creek Harbour: жизнь у воды в новом деловом центре Дубая" data-excerpt="Один из самых масштабных новых проектов Дубая — Dubai Creek Harbour от Emaar. Разбираем жилые комплексы, цены и инвестиционный потенциал.">
+    <p>Dubai Creek Harbour — мастер-девелопмент от Emaar Properties площадью 6 квадратных километров на берегу Creek. Это новый деловой и жилой район, который должен стать «вторым Downtown» Дубая. Здесь строится Creek Tower — башня, которая по планам должна превзойти по высоте Burj Khalifa.</p>
+    <div class="highlight">«Creek Harbour — один из немногих районов Дубая, где ещё можно купить объект от Emaar по относительно доступным ценам с высоким потенциалом роста.»</div>
+    <h3>Ключевые жилые комплексы</h3>
+    <table class="rec-table">
+      <thead><tr><th>ЖК</th><th>Тип</th><th>Цена от</th><th>Сдача</th><th>Статус</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Creek Edge</td><td>Апартаменты 1–3 bed</td><td>1 200 000 AED</td><td>Сдан 2023</td><td class="star" style="color:var(--teal);">Готов</td></tr>
+        <tr><td class="name-col">Creek Gate</td><td>Апартаменты 1–3 bed</td><td>1 100 000 AED</td><td>Сдан 2022</td><td class="star" style="color:var(--teal);">Готов</td></tr>
+        <tr><td class="name-col">Harbour Gate</td><td>Апартаменты 1–3 bed</td><td>1 050 000 AED</td><td>Сдан 2021</td><td class="star" style="color:var(--teal);">Готов</td></tr>
+        <tr><td class="name-col">Creek Waters 2</td><td>Апартаменты, пентхаусы</td><td>1 400 000 AED</td><td>2026</td><td style="color:var(--text-muted);">Офплан</td></tr>
+        <tr><td class="name-col">Savanna</td><td>Апартаменты 1–3 bed</td><td>1 300 000 AED</td><td>2027</td><td style="color:var(--text-muted);">Офплан</td></tr>
+      </tbody>
+    </table>
+    <h3>Почему Creek Harbour привлекает инвесторов</h3>
+    <p>Район строится с нуля и ещё не в полной мере оценён рынком. Готовые объекты показывают ROI 6–7,5% на аренде, а офплан-проекты на ранних стадиях дают потенциал прироста 25–40% к сдаче. Инфраструктура активно развивается: уже открыты набережная, торговый центр Dubai Creek Harbour, рестораны и парки.</p>
+    <h3>Транспортная доступность</h3>
+    <p>Район находится в 15 минутах езды от Downtown Dubai. Строится ветка метро, которая свяжет Creek Harbour с остальным городом. До аэропорта DXB — 10 минут.</p>
+    <h3>На что обратить внимание</h3>
+    <p>Creek Tower всё ещё строится и сроки сдачи неоднократно переносились. Это не влияет на жилые корпуса, но важно понимать: инфраструктура района ещё не достигла зрелости. Отличный выбор для долгосрочного инвестора с горизонтом 3–5 лет.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Вывод редакции</div>
+      <h3>Стоит ли покупать в Creek Harbour</h3>
+      <p>Да — если вы готовы к горизонту 3–5 лет. Государственный застройщик Emaar гарантирует завершение проектов. Creek Harbour — одна из немногих точек роста, где ещё не поздно войти. <strong>DDA Real Estate</strong> и <strong>Betterhomes</strong> имеют в портфеле объекты этого района.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">↑</span> ROI 6–7.5%</div>
+        <div class="rec-item"><span class="num">↑</span> Рост цен 25–40%</div>
+        <div class="rec-item"><span class="num">✓</span> Застройщик Emaar</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="14" data-tag="Новостройки" data-type="Обзор ЖК" data-title="Damac Lagoons: жизнь у лагуны — обзор самого обсуждаемого проекта" data-excerpt="Damac Lagoons — тематический мастер-проект с искусственными лагунами, вдохновлённый курортами Средиземноморья. Цены, сдача, плюсы и минусы.">
+    <p>Damac Lagoons — один из самых амбициозных проектов частного застройщика в Дубае. Концепция простая и мощная: жилой комплекс, вдохновлённый средиземноморскими курортами — Мальта, Венеция, Марокко, Мальдивы, Португалия, Сантьяго и Коста-Брава. Каждый кластер — отдельный мини-курорт с бассейнами-лагунами, пляжами с белым песком и тематической архитектурой.</p>
+    <div class="highlight">«Damac Lagoons продался в рекордные сроки — несколько кластеров были распроданы за часы после запуска. Это говорит о реальном спросе, а не маркетинге.»</div>
+    <h3>Кластеры и статус сдачи</h3>
+    <table class="rec-table">
+      <thead><tr><th>Кластер</th><th>Тематика</th><th>Тип жилья</th><th>Цена от</th><th>Сдача</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Malta</td><td>Мальта</td><td>Таунхаусы, виллы</td><td>1 500 000 AED</td><td>2025–2026</td></tr>
+        <tr><td class="name-col">Venice</td><td>Венеция</td><td>Таунхаусы, виллы</td><td>1 600 000 AED</td><td>2025–2026</td></tr>
+        <tr><td class="name-col">Morocco</td><td>Марокко</td><td>Таунхаусы</td><td>1 450 000 AED</td><td>2025</td></tr>
+        <tr><td class="name-col">Maldives</td><td>Мальдивы</td><td>Таунхаусы, виллы</td><td>1 700 000 AED</td><td>2026</td></tr>
+        <tr><td class="name-col">Costa Brava</td><td>Испания</td><td>Таунхаусы, апартаменты</td><td>1 300 000 AED</td><td>2027</td></tr>
+        <tr><td class="name-col">Portofino</td><td>Италия</td><td>Виллы, пентхаусы</td><td>2 200 000 AED</td><td>2027</td></tr>
+      </tbody>
+    </table>
+    <h3>Инвестиционный потенциал</h3>
+    <p>Покупатели, вошедшие в Malta и Morocco на раннем этапе в 2022 году, уже зафиксировали прирост стоимости 35–50%. Те, кто входит сейчас в более поздние кластеры (Portofino, Costa Brava), ещё могут рассчитывать на 20–30% роста к сдаче. ROI от аренды прогнозируется 7–9% после завершения инфраструктуры.</p>
+    <h3>Риски и что учесть</h3>
+    <p>Damac исторически допускает задержки в 6–18 месяцев. Malta и Venice уже задержаны. Это рыночная реальность — закладывайте буфер при финансовом планировании. Рассрочка у Damac, как правило, агрессивная: 50/50 или 60/40 post-handover. Уточняйте актуальные условия у брокера.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Вывод редакции</div>
+      <h3>Damac Lagoons — для кого</h3>
+      <p>Отличный выбор для инвестора с горизонтом 3–4 года и аппетитом к риску. Концепция уникальная, спрос реальный. <strong>DDA Real Estate</strong> — аккредитованный партнёр Damac и поможет подобрать кластер под ваш бюджет с лучшими условиями рассрочки.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">↑</span> Рост 20–50%</div>
+        <div class="rec-item"><span class="num">↑</span> ROI 7–9%</div>
+        <div class="rec-item"><span class="num">!</span> Риск задержек</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="15" data-tag="Новостройки" data-type="Обзор ЖК" data-title="Sobha Hartland 2: элитный зелёный квартал в центре MBR City" data-excerpt="Sobha Hartland 2 — продолжение одного из самых качественных жилых проектов Дубая. Разбираем, почему покупатели выбирают Sobha и чего ожидать инвесторам.">
+    <p>Sobha Hartland 2 — второй этап флагманского проекта застройщика Sobha Realty в Mohammed Bin Rashid City. Если первый Hartland зарекомендовал себя как квартал с лучшим качеством отделки в своём сегменте, то Hartland 2 делает ставку на ещё большую зелень, водные объекты и интеграцию природы в городскую ткань.</p>
+    <div class="highlight">«Sobha — единственный застройщик Дубая, который полностью контролирует весь цикл строительства: от проектирования до отделки. Это и есть секрет их качества.»</div>
+    <h3>Комплексы в Sobha Hartland 2</h3>
+    <table class="rec-table">
+      <thead><tr><th>Комплекс</th><th>Тип</th><th>Цена от</th><th>Сдача</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Sobha Orbis</td><td>Апартаменты 1–3 bed</td><td>1 100 000 AED</td><td>2027</td></tr>
+        <tr><td class="name-col">Sobha Solis</td><td>Апартаменты 1–2 bed</td><td>980 000 AED</td><td>2027</td></tr>
+        <tr><td class="name-col">Sobha Elwood</td><td>Виллы 3–5 bed</td><td>4 200 000 AED</td><td>2027</td></tr>
+        <tr><td class="name-col">Sobha Aquamont</td><td>Апартаменты с видом на воду</td><td>1 350 000 AED</td><td>2028</td></tr>
+        <tr><td class="name-col">Sobha Skyvistas</td><td>Пентхаусы, sky villas</td><td>3 800 000 AED</td><td>2028</td></tr>
+      </tbody>
+    </table>
+    <h3>Почему Sobha выбирают осознанные покупатели</h3>
+    <p>В отличие от большинства застройщиков, Sobha не использует субподрядчиков — все работы выполняются собственными командами. Это даёт предсказуемое качество и значительно меньше снагов при приёмке. Покупатели, приобретавшие в первом Hartland, отмечают отделку уровня, которого сложно добиться при стандартном девелопменте.</p>
+    <h3>Локация и инфраструктура</h3>
+    <p>MBR City расположен в 10 минутах от Downtown Dubai. Рядом — Dubai Hills Mall, школы Hartland International и GEMS, парки, велодорожки. Район позиционируется как семейный — высокий стабильный спрос на аренду от экспатов с детьми. ROI по апартаментам 6,5–8% годовых.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Вывод редакции</div>
+      <h3>Для кого подходит Sobha Hartland 2</h3>
+      <p>Для покупателей, которые ценят качество выше маркетинга. Цены выше среднего по рынку, но объекты Sobha держат ликвидность лучше большинства конкурентов. Идеален для семей и долгосрочных инвесторов. Обратитесь в <strong>Metropolitan Premium</strong> или <strong>DDA Real Estate</strong> — они работают с Sobha напрямую.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">✓</span> Лучшее качество отделки</div>
+        <div class="rec-item"><span class="num">↑</span> ROI 6.5–8%</div>
+        <div class="rec-item"><span class="num">✓</span> Семейный район</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="16" data-tag="Новостройки" data-type="Обзор ЖК" data-title="Dubai Hills Estate: лучший семейный район — новые проекты 2025–2026" data-excerpt="Dubai Hills Estate от Emaar — зрелый зелёный район с лучшей в Дубае семейной инфраструктурой. Что сейчас строится и где ещё можно войти.">
+    <p>Dubai Hills Estate — один из самых востребованных жилых районов Дубая. Мастер-проект от Emaar занимает 11 квадратных километров, включает парк площадью 180 гектаров, гольф-поле, торговый центр Dubai Hills Mall и десятки жилых комплексов. Несмотря на зрелость района, новые проекты здесь запускаются регулярно.</p>
+    <div class="highlight">«Dubai Hills Estate — единственный район Дубая, где можно жить в вилле с садом в 10 минутах от Downtown, не жертвуя удобством и инфраструктурой.»</div>
+    <h3>Актуальные новые проекты</h3>
+    <table class="rec-table">
+      <thead><tr><th>Проект</th><th>Тип</th><th>Цена от</th><th>Сдача</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Golf Place Terraces</td><td>Виллы 4–6 bed</td><td>7 500 000 AED</td><td>2026</td></tr>
+        <tr><td class="name-col">Elvira</td><td>Апартаменты 1–3 bed</td><td>1 100 000 AED</td><td>2026</td></tr>
+        <tr><td class="name-col">Lime Gardens</td><td>Апартаменты 1–3 bed</td><td>1 050 000 AED</td><td>Сдан 2024</td></tr>
+        <tr><td class="name-col">Park Field</td><td>Апартаменты 1–3 bed</td><td>980 000 AED</td><td>Сдан 2024</td></tr>
+        <tr><td class="name-col">Club Drive</td><td>Апартаменты с видом на поле</td><td>1 200 000 AED</td><td>2026</td></tr>
+        <tr><td class="name-col">Greenway</td><td>Таунхаусы 3–4 bed</td><td>2 800 000 AED</td><td>2026</td></tr>
+      </tbody>
+    </table>
+    <h3>Цены и динамика рынка</h3>
+    <p>Апартаменты в Dubai Hills с 2021 по 2025 год выросли в цене на 65–80%. Виллы подорожали ещё более значительно — до 120% в отдельных субкластерах. Сейчас рынок стабилизировался, но спрос по-прежнему превышает предложение. ROI от аренды апартаментов — 6–7,5%, вилл — 4–5,5%.</p>
+    <h3>Плюсы района для жизни</h3>
+    <p>Школы GEMS, Dunecrest American School, King's College Hospital, Dubai Hills Mall, парк, велодорожки, гольф. Один из немногих районов Дубая, где семья с детьми может жить, почти не выезжая за пределы сообщества.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Вывод редакции</div>
+      <h3>Dubai Hills Estate — стоит ли покупать сейчас</h3>
+      <p>Да — особенно апартаменты в новых проектах от Emaar (Elvira, Club Drive). Государственный застройщик, зрелая инфраструктура, высокая ликвидность. Это один из самых безопасных выборов на рынке Дубая. <strong>Emaar</strong> и <strong>DDA Real Estate</strong> помогут с подбором объекта.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">✓</span> Emaar — надёжно</div>
+        <div class="rec-item"><span class="num">↑</span> ROI 6–7.5%</div>
+        <div class="rec-item"><span class="num">✓</span> Лучший семейный район</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="17" data-tag="Новостройки" data-type="Обзор ЖК" data-title="Binghatti Bugatti Residences: самый обсуждаемый люкс-проект 2025–2026" data-excerpt="Branded residences с интерьерами от Bugatti в Business Bay — уникальный проект, который стал символом нового уровня люкса в Дубае.">
+    <p>Binghatti Bugatti Residences — это не просто жилой комплекс, это культурный феномен. Башня высотой 43 этажа в Business Bay с интерьерами и деталями от легендарного автомобильного бренда Bugatti. Проект был распродан почти мгновенно после анонса в 2023 году и сейчас активно строится.</p>
+    <div class="highlight">«Bugatti Residences — первый в мире жилой проект под брендом Bugatti. Минимальная стоимость юнита — от 5 миллионов долларов.»</div>
+    <h3>Характеристики проекта</h3>
+    <table class="rec-table">
+      <thead><tr><th>Параметр</th><th>Значение</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Застройщик</td><td>Binghatti Developers</td></tr>
+        <tr><td class="name-col">Бренд</td><td>Bugatti</td></tr>
+        <tr><td class="name-col">Расположение</td><td>Business Bay, Dubai</td></tr>
+        <tr><td class="name-col">Этажей</td><td>43</td></tr>
+        <tr><td class="name-col">Юнитов</td><td>182 резиденции + 11 Sky Mansions</td></tr>
+        <tr><td class="name-col">Цена от</td><td>18 500 000 AED (~$5 000 000)</td></tr>
+        <tr><td class="name-col">Сдача</td><td>2026</td></tr>
+        <tr><td class="name-col">Особенности</td><td>Частный бассейн в каждом юните, автомобиль Bugatti в подарок</td></tr>
+      </tbody>
+    </table>
+    <h3>Инвестиционная логика</h3>
+    <p>Проект уже распродан, но на вторичном рынке появляются объекты с наценкой 15–25% к первоначальной цене. Branded residences в Дубае исторически показывают высокую ликвидность и устойчивость к коррекциям рынка. Аудитория — состоятельные покупатели из Европы, Ближнего Востока и Азии.</p>
+    <h3>Другие проекты Binghatti в этом сегменте</h3>
+    <p>После успеха Bugatti, Binghatti запустил Mercedes-Benz Places и Jacob & Co Residences. Все три проекта ориентированы на ультра-премиум сегмент и позиционируют Дубай как мировую столицу branded living.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Вывод редакции</div>
+      <h3>Для кого Bugatti Residences</h3>
+      <p>Для покупателей с бюджетом от $5 млн, которые хотят актив с уникальным позиционированием. Вторичный рынок этих объектов крайне тонкий, поэтому ликвидность зависит от настроений ультра-премиум сегмента. Обратитесь в <strong>Gulf Sotheby's Realty</strong> или <strong>Espace Real Estate</strong>.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">5M+</span> $ бюджет</div>
+        <div class="rec-item"><span class="num">↑</span> Уникальный актив</div>
+        <div class="rec-item"><span class="num">!</span> Тонкий рынок</div>
+      </div>
+    </div>
+  </article>
+
+  <article data-id="18" data-tag="Новостройки" data-type="Обзор ЖК" data-title="Tilal Al Ghaf от Majid Al Futtaim: лагуны, виллы и лучшее семейное сообщество" data-excerpt="Tilal Al Ghaf — мастер-проект с кристально чистой лагуной в центре и лучшей репутацией среди семейных покупателей Дубая 2025–2026.">
+    <p>Tilal Al Ghaf — проект застройщика Majid Al Futtaim (создатели Mall of the Emirates) в районе Hessa Street. Центр сообщества — искусственная лагуна Lagoon Al Ghaf с кристально чистой водой, пляжами и водными видами спорта. Это один из немногих проектов в Дубае, где вы буквально живёте на берегу.</p>
+    <div class="highlight">«Tilal Al Ghaf — единственный проект в Дубае с настоящей лагуной для плавания прямо во дворе. Неудивительно, что все фазы раскупаются за дни.»</div>
+    <h3>Фазы и актуальные предложения</h3>
+    <table class="rec-table">
+      <thead><tr><th>Фаза / ЖК</th><th>Тип</th><th>Цена от</th><th>Сдача</th></tr></thead>
+      <tbody>
+        <tr><td class="name-col">Elan</td><td>Таунхаусы 3–4 bed</td><td>2 100 000 AED</td><td>Сдан 2023</td></tr>
+        <tr><td class="name-col">Plagette 32</td><td>Виллы 4–6 bed</td><td>5 500 000 AED</td><td>2025</td></tr>
+        <tr><td class="name-col">Elysian Mansions</td><td>Мансионы 6–7 bed</td><td>22 000 000 AED</td><td>2025</td></tr>
+        <tr><td class="name-col">Serenity Mansions</td><td>Мансионы 5–7 bed</td><td>18 000 000 AED</td><td>2026</td></tr>
+        <tr><td class="name-col">Lanai Islands</td><td>Виллы на частных островах</td><td>35 000 000 AED</td><td>2026</td></tr>
+      </tbody>
+    </table>
+    <h3>Инфраструктура и образ жизни</h3>
+    <p>Помимо лагуны: школа GEMS, торговый ретейл, рестораны, фитнес-центры, велодорожки длиной 11 км, детские зоны. Проект позиционируется как Resort Living — отдых не выезжая за пределы сообщества. Спрос стабильно высокий от семей с детьми.</p>
+    <h3>Вторичный рынок</h3>
+    <p>Таунхаусы в Elan, купленные при запуске за 1,8 млн AED, сегодня стоят 2,8–3,2 млн AED — рост 55–80% за 2 года. Виллы Plagette показывают аналогичную динамику. Ликвидность объектов высокая — спрос превышает предложение на вторичке.</p>
+    <div class="rec-box">
+      <div class="rec-box-label">★ Вывод редакции</div>
+      <h3>Tilal Al Ghaf — лучший выбор для семей</h3>
+      <p>Если вы ищете виллу или таунхаус для жизни с детьми — Tilal Al Ghaf в нашем топ-3. Концепция уникальная, застройщик надёжный. Новые фазы запускаются регулярно. Следите за анонсами через <strong>DDA Real Estate</strong> или <strong>Haus & Haus</strong> — они первыми получают доступ к запускам.</p>
+      <div class="rec-items">
+        <div class="rec-item"><span class="num">↑</span> Рост 55–80%</div>
+        <div class="rec-item"><span class="num">✓</span> Лагуна во дворе</div>
+        <div class="rec-item"><span class="num">✓</span> Надёжный застройщик</div>
+      </div>
+    </div>
+  </article>
+
+</div><!-- end #ap-data -->
+
+<script>
+// ─── ARTICLES PAGE ────────────────────────────────────────────────
+function showArticlesPage(openId) {
+  document.getElementById('articles-page').style.display = 'block';
+  document.body.style.overflow = 'hidden';
+  apRenderCards('all');
+  if (openId) {
+    setTimeout(function(){ apOpenArticle(openId); }, 60);
+  } else {
+    document.getElementById('ap-list-view').style.display = 'block';
+    document.getElementById('ap-reader-view').style.display = 'none';
+    document.getElementById('ap-breadcrumb').textContent = 'Все статьи';
+  }
+  document.getElementById('articles-page').scrollTop = 0;
+}
+
+function hideArticlesPage() {
+  document.getElementById('articles-page').style.display = 'none';
+  document.body.style.overflow = '';
+  window.scrollTo(0,0);
+}
+
+function apRenderCards(tag) {
+  var items = document.querySelectorAll('#ap-data article');
+  var grid = document.getElementById('ap-cards');
+  grid.innerHTML = '';
+  items.forEach(function(item) {
+    var t = item.getAttribute('data-tag');
+    if (tag !== 'all' && t !== tag) return;
+    var id = item.getAttribute('data-id');
+    var title = item.getAttribute('data-title');
+    var type = item.getAttribute('data-type');
+    var excerpt = item.getAttribute('data-excerpt');
+    var card = document.createElement('div');
+    card.style.cssText = 'background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:2rem;display:flex;flex-direction:column;gap:0.9rem;cursor:pointer;transition:box-shadow 0.25s, transform 0.25s;';
+    card.onmouseover = function(){ this.style.boxShadow='0 8px 30px rgba(15,33,64,0.1)'; this.style.transform='translateY(-2px)'; };
+    card.onmouseout = function(){ this.style.boxShadow='none'; this.style.transform='none'; };
+    card.innerHTML =
+      '<div style="display:flex;align-items:center;gap:0.8rem;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;font-family:\'Outfit\',sans-serif;">' +
+        '<span style="color:var(--teal);font-weight:500;">' + t + '</span>' +
+        '<span style="width:3px;height:3px;border-radius:50%;background:var(--teal);display:inline-block;"></span>' +
+        '<span style="color:var(--text-dim);">' + type + '</span>' +
+      '</div>' +
+      '<div style="font-family:\'Playfair Display\',serif;font-size:1.2rem;font-weight:400;color:var(--navy);line-height:1.3;">' + title + '</div>' +
+      '<div style="font-size:0.83rem;color:var(--text-muted);line-height:1.8;font-family:\'Outfit\',sans-serif;flex:1;">' + excerpt + '</div>' +
+      '<div style="font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--teal);font-weight:500;font-family:\'Outfit\',sans-serif;">Читать →</div>';
+    card.onclick = function(){ apOpenArticle(id); };
+    grid.appendChild(card);
+  });
+}
+
+function apFilter(tag, btn) {
+  document.querySelectorAll('.ap-tab').forEach(function(t) {
+    t.style.borderBottomColor = 'transparent';
+    t.style.color = 'rgba(245,240,232,0.4)';
+  });
+  btn.style.borderBottomColor = 'var(--teal)';
+  btn.style.color = 'var(--teal-light)';
+  apRenderCards(tag);
+}
+
+function apOpenArticle(id) {
+  var item = document.querySelector('#ap-data article[data-id="' + id + '"]');
+  if (!item) return;
+  var title = item.getAttribute('data-title');
+  var tag = item.getAttribute('data-tag');
+  var type = item.getAttribute('data-type');
+  var content = item.innerHTML;
+  var formId = 'art-form-' + id;
+  var successId = 'art-success-' + id;
+  var articleForm =
+    '<div style="margin-top:3rem;background:var(--navy);border-radius:6px;padding:2.5rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;">' +
+      '<div style="max-width:340px;">' +
+        '<p style="font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--teal-light);margin-bottom:0.7rem;font-family:\'Outfit\',sans-serif;">Бесплатная консультация</p>' +
+        '<h3 style="font-family:\'Playfair Display\',serif;font-size:1.5rem;font-weight:400;color:var(--sand);line-height:1.25;margin-bottom:0.8rem;">Выбрать подходящее <em style="font-style:italic;color:var(--teal-light);">агентство</em></h3>' +
+        '<p style="font-size:0.85rem;color:rgba(245,240,232,0.5);font-family:\'Outfit\',sans-serif;line-height:1.75;">Оставьте имя и телефон — подберём агентство под ваши задачи и бюджет. Ответим в течение 30 минут.</p>' +
+      '</div>' +
+      '<div style="flex:1;min-width:260px;max-width:340px;">' +
+        '<div id="' + formId + '" style="display:flex;flex-direction:column;gap:0.85rem;">' +
+          '<div style="display:flex;flex-direction:column;gap:0.3rem;">' +
+            '<label style="font-size:0.63rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(245,240,232,0.38);font-family:\'Outfit\',sans-serif;font-weight:500;">Ваше имя *</label>' +
+            '<input type="text" placeholder="Александр" style="padding:0.7rem 0.95rem;border:1px solid rgba(255,255,255,0.1);border-radius:3px;font-size:0.86rem;font-family:\'Outfit\',sans-serif;color:var(--sand);background:rgba(255,255,255,0.07);outline:none;" onfocus="this.style.borderColor=\'var(--teal-light)\'" onblur="this.style.borderColor=\'rgba(255,255,255,0.1)\'" oninput="document.getElementById(\'' + formId + '\').dataset.name=this.value">' +
+          '</div>' +
+          '<div style="display:flex;flex-direction:column;gap:0.3rem;">' +
+            '<label style="font-size:0.63rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(245,240,232,0.38);font-family:\'Outfit\',sans-serif;font-weight:500;">Телефон / WhatsApp *</label>' +
+            '<input type="tel" placeholder="+7 900 000 00 00" style="padding:0.7rem 0.95rem;border:1px solid rgba(255,255,255,0.1);border-radius:3px;font-size:0.86rem;font-family:\'Outfit\',sans-serif;color:var(--sand);background:rgba(255,255,255,0.07);outline:none;" onfocus="this.style.borderColor=\'var(--teal-light)\'" onblur="this.style.borderColor=\'rgba(255,255,255,0.1)\'" oninput="document.getElementById(\'' + formId + '\').dataset.phone=this.value">' +
+          '</div>' +
+          '<button onclick="submitArticleForm(\'' + formId + '\',\'' + successId + '\')" style="padding:0.85rem;border:none;border-radius:3px;cursor:pointer;background:linear-gradient(135deg,#C9A84C,#E8C96A);color:#0F2140;font-family:\'Outfit\',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;box-shadow:0 4px 16px rgba(201,168,76,0.28);transition:filter 0.2s,transform 0.2s;" onmouseover="this.style.filter=\'brightness(1.08)\';this.style.transform=\'translateY(-1px)\'" onmouseout="this.style.filter=\'none\';this.style.transform=\'none\'">Выбрать подходящее агентство</button>' +
+          '<p style="font-size:0.68rem;color:rgba(245,240,232,0.22);text-align:center;font-family:\'Outfit\',sans-serif;">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>' +
+        '</div>' +
+        '<div id="' + successId + '" style="display:none;text-align:center;padding:1.2rem 0;">' +
+          '<div style="font-size:2.2rem;margin-bottom:0.7rem;">✅</div>' +
+          '<div style="font-family:\'Playfair Display\',serif;font-size:1.15rem;color:var(--sand);margin-bottom:0.4rem;">Заявка принята!</div>' +
+          '<p style="font-size:0.82rem;color:rgba(245,240,232,0.5);font-family:\'Outfit\',sans-serif;line-height:1.7;">Свяжемся в течение 30 минут.</p>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+  document.getElementById('ap-reader-content').innerHTML =
+    '<div style="display:flex;gap:1rem;align-items:center;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;font-family:\'Outfit\',sans-serif;margin-bottom:1.5rem;">' +
+      '<span style="background:var(--teal);color:#fff;padding:0.25rem 0.75rem;border-radius:2px;font-weight:500;">' + tag + '</span>' +
+      '<span style="color:var(--text-dim);">' + type + '</span>' +
+    '</div>' +
+    '<h2 style="font-family:\'Playfair Display\',serif;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:400;color:var(--navy);line-height:1.2;margin-bottom:2rem;">' + title + '</h2>' +
+    '<div class="article-full" style="border:none;padding:0;background:transparent;margin:0;">' + content + '</div>' +
+    articleForm;
+  document.getElementById('ap-list-view').style.display = 'none';
+  document.getElementById('ap-reader-view').style.display = 'block';
+  document.getElementById('ap-breadcrumb').textContent = title.length > 40 ? title.substring(0,40) + '…' : title;
+  document.getElementById('articles-page').scrollTop = 0;
+}
+
+function submitArticleForm(formId, successId) {
+  var form = document.getElementById(formId);
+  var name = (form.dataset.name || '').trim();
+  var phone = (form.dataset.phone || '').trim();
+  if (!name || !phone) { alert('Пожалуйста, заполните имя и телефон'); return; }
+  form.style.display = 'none';
+  document.getElementById(successId).style.display = 'block';
+}
+
+function apBackToList() {
+  document.getElementById('ap-reader-view').style.display = 'none';
+  document.getElementById('ap-list-view').style.display = 'block';
+  document.getElementById('ap-breadcrumb').textContent = 'Все статьи';
+  document.getElementById('articles-page').scrollTop = 0;
+}
+</script>
+
+<div class="divider"></div>
+
+<div class="divider"></div>
+
+<section class="tips" id="tips">
+  <div class="section-label">Практические советы</div>
+  <h2 class="section-title">Как выбрать агентство:<br><em>8 правил</em></h2>
+  <div class="tips-grid">
+    <div class="tip-card"><div class="tip-num">01</div><div class="tip-title">Проверяйте лицензию RERA</div><p class="tip-body">Каждый брокер в Дубае обязан иметь лицензию RERA. Проверить номер можно бесплатно на сайте DubaiLand или через приложение Dubai REST. Работа с нелицензированным агентом — огромный юридический риск.</p></div>
+    <div class="tip-card"><div class="tip-num">02</div><div class="tip-title">Избегайте эксклюзивных контрактов</div><p class="tip-body">Надёжные агентства не требуют подписывать эксклюзив на первом же этапе. Если вас давят на быстрое решение и эксклюзивный договор — это тревожный сигнал.</p></div>
+    <div class="tip-card"><div class="tip-num">03</div><div class="tip-title">Работайте с русскоязычными агентами</div><p class="tip-body">У всех крупных агентств (Emaar, Betterhomes, Damac) есть русскоязычные менеджеры. Это критически важно для понимания всех нюансов договора и финансовых условий.</p></div>
+    <div class="tip-card"><div class="tip-num">04</div><div class="tip-title">Проверяйте проект в DLD</div><p class="tip-body">Все зарегистрированные объекты недвижимости в Дубае видны в реестре Dubai Land Department. Прежде чем вносить депозит — убедитесь, что проект зарегистрирован и эскроу-счёт открыт.</p></div>
+    <div class="tip-card"><div class="tip-num">05</div><div class="tip-title">Уточняйте условия SPA</div><p class="tip-body">Sale & Purchase Agreement — ключевой документ. Обратите внимание на штрафные санкции при задержке застройщика, механизм расторжения и условия рассрочки. Юридическая проверка SPA стоит $500–800 и того стоит.</p></div>
+    <div class="tip-card"><div class="tip-num">06</div><div class="tip-title">Не покупайте через Instagram</div><p class="tip-body">Большинство мошеннических схем начинается в социальных сетях. Человек с красивыми фото из Дубая — ещё не брокер. Всегда работайте с официальными офисами компаний или их верифицированными партнёрами.</p></div>
+    <div class="tip-card"><div class="tip-num">07</div><div class="tip-title">Изучайте сервисные сборы</div><p class="tip-body">Service charge — ежегодный взнос за обслуживание комплекса. В luxury-проектах он может достигать 30–50 AED/кв.фут в год. Это существенно влияет на реальный ROI. Всегда уточняйте этот параметр.</p></div>
+    <div class="tip-card"><div class="tip-num">08</div><div class="tip-title">Посетите объект лично</div><p class="tip-body">Даже при покупке офплана — посетите шоурум, готовые аналоги, район. Многие покупатели, сделавшие сделку дистанционно под давлением агентов, потом сожалели о выборе локации.</p></div>
+  </div>
+
+  <!-- CTA block -->
+  <div style="margin-top:3.5rem; background:var(--navy); border-radius:6px; padding:3rem; display:flex; align-items:center; justify-content:space-between; gap:2.5rem; flex-wrap:wrap;">
+    <div style="max-width:420px;">
+      <p style="font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--teal-light);margin-bottom:0.8rem;font-family:'Outfit',sans-serif;">Бесплатная консультация</p>
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:400;color:var(--sand);line-height:1.25;margin-bottom:0.9rem;">Выбрать подходящее <em style="font-style:italic;color:var(--teal-light);">агентство</em></h3>
+      <p style="font-size:0.88rem;color:rgba(245,240,232,0.55);font-family:'Outfit',sans-serif;line-height:1.8;">Оставьте имя и телефон — мы изучим ваши задачи и подберём агентство, которое подходит именно вам. Ответим в течение 30 минут.</p>
+    </div>
+    <div style="flex:1;min-width:280px;max-width:380px;">
+      <div id="tips-form" style="display:flex;flex-direction:column;gap:0.9rem;">
+        <div style="display:flex;flex-direction:column;gap:0.35rem;">
+          <label style="font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(245,240,232,0.4);font-family:'Outfit',sans-serif;font-weight:500;">Ваше имя *</label>
+          <input id="tips-name" type="text" placeholder="Александр" style="padding:0.75rem 1rem;border:1px solid rgba(255,255,255,0.12);border-radius:3px;font-size:0.88rem;font-family:'Outfit',sans-serif;color:var(--sand);background:rgba(255,255,255,0.07);outline:none;transition:border-color 0.2s;" onfocus="this.style.borderColor='var(--teal-light)'" onblur="this.style.borderColor='rgba(255,255,255,0.12)'">
+        </div>
+        <div style="display:flex;flex-direction:column;gap:0.35rem;">
+          <label style="font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(245,240,232,0.4);font-family:'Outfit',sans-serif;font-weight:500;">Телефон / WhatsApp *</label>
+          <input id="tips-phone" type="tel" placeholder="+7 900 000 00 00" style="padding:0.75rem 1rem;border:1px solid rgba(255,255,255,0.12);border-radius:3px;font-size:0.88rem;font-family:'Outfit',sans-serif;color:var(--sand);background:rgba(255,255,255,0.07);outline:none;transition:border-color 0.2s;" onfocus="this.style.borderColor='var(--teal-light)'" onblur="this.style.borderColor='rgba(255,255,255,0.12)'">
+        </div>
+        <button onclick="submitTipsForm()" style="padding:0.9rem;border:none;border-radius:3px;cursor:pointer;background:linear-gradient(135deg,#C9A84C,#E8C96A);color:#0F2140;font-family:'Outfit',sans-serif;font-size:0.85rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;box-shadow:0 4px 18px rgba(201,168,76,0.3);transition:filter 0.2s,transform 0.2s;" onmouseover="this.style.filter='brightness(1.08)';this.style.transform='translateY(-1px)'" onmouseout="this.style.filter='none';this.style.transform='none'">
+          Выбрать подходящее агентство
+        </button>
+        <p style="font-size:0.7rem;color:rgba(245,240,232,0.25);text-align:center;font-family:'Outfit',sans-serif;">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+      </div>
+      <div id="tips-success" style="display:none;text-align:center;padding:1.5rem 0;">
+        <div style="font-size:2.5rem;margin-bottom:0.8rem;">✅</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--sand);margin-bottom:0.5rem;">Заявка принята!</div>
+        <p style="font-size:0.84rem;color:rgba(245,240,232,0.55);font-family:'Outfit',sans-serif;line-height:1.7;">Свяжемся с вами в течение 30 минут и подберём лучший вариант.</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<script>
+function submitTipsForm() {
+  var name = document.getElementById('tips-name').value.trim();
+  var phone = document.getElementById('tips-phone').value.trim();
+  if (!name || !phone) { alert('Пожалуйста, заполните имя и телефон'); return; }
+  document.getElementById('tips-form').style.display = 'none';
+  document.getElementById('tips-success').style.display = 'block';
+}
+</script>
+
+<footer>
+  <div class="footer-logo">Гид агентств в ОАЭ</div>
+  <div class="footer-note">Информация носит ознакомительный характер.<br>Перед покупкой недвижимости проконсультируйтесь с лицензированным юристом.</div>
+</footer>
+
+</body>
+</html>
