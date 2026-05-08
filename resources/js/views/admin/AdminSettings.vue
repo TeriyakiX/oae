@@ -5,7 +5,6 @@
         <div class="s-section"><h3>Основная информация</h3>
             <div class="fg-row">
                 <div class="fg"><label>Название сайта</label><input v-model="settings.site_name" placeholder="Гид агентств в ОАЭ"></div>
-                <div class="fg"><label>Год рейтинга</label><input v-model="settings.rating_year" placeholder="2026"></div>
             </div>
             <div class="fg"><label>Описание Hero</label><textarea v-model="settings.hero_description" rows="3" placeholder="Описание для hero-блока..."></textarea></div>
         </div>
@@ -13,7 +12,15 @@
         <div class="s-section"><h3>Статистика</h3>
             <div class="fg-row">
                 <div class="fg"><label>Счётчик агентств</label><input v-model="settings.stats_agencies" placeholder="50+"></div>
+                <div class="fg"><label>Подпись агентств</label><input v-model="settings.stats_agencies_label" placeholder="Агентств в рейтинге"></div>
+            </div>
+            <div class="fg-row">
                 <div class="fg"><label>Счётчик статей</label><input v-model="settings.stats_articles" placeholder="12+"></div>
+                <div class="fg"><label>Подпись статей</label><input v-model="settings.stats_articles_label" placeholder="Экспертных статей"></div>
+            </div>
+            <div class="fg-row">
+                <div class="fg"><label>Год (статистика)</label><input v-model="settings.stats_year" placeholder="2026"></div>
+                <div class="fg"><label>Подпись к году</label><input v-model="settings.stats_year_label" placeholder="Актуальные данные"></div>
             </div>
         </div>
 
@@ -22,6 +29,8 @@
                 <div class="fg"><label>Email для заявок</label><input v-model="settings.admin_email" placeholder="admin@example.com"></div>
                 <div class="fg"><label>Телефон</label><input v-model="settings.contact_phone" placeholder="+971 800 332"></div>
             </div>
+            <div class="fg"><label>Email (контактный)</label><input v-model="settings.contact_email" placeholder="info@example.com"></div>
+            <div class="fg"><label>Адрес</label><input v-model="settings.contact_address" placeholder="Dubai, UAE"></div>
         </div>
 
         <div class="s-section"><h3>SEO</h3>
@@ -50,9 +59,15 @@ const settings = ref({
     rating_year: '',
     hero_description: '',
     stats_agencies: '',
+    stats_agencies_label: '',
     stats_articles: '',
+    stats_articles_label: '',
+    stats_year: '',
+    stats_year_label: '',
     admin_email: '',
     contact_phone: '',
+    contact_email: '',
+    contact_address: '',
     seo_title: '',
     seo_description: '',
     seo_keywords: ''
@@ -75,7 +90,6 @@ const fetchSettings = async () => {
         const res = await fetch('/api/admin/settings', { headers: getHeaders() });
         const data = await res.json();
         if (data.success) {
-            // Преобразуем группированные данные в плоский объект
             const flatSettings = {};
             if (data.data) {
                 Object.values(data.data).forEach(group => {
@@ -89,9 +103,15 @@ const fetchSettings = async () => {
                 rating_year: flatSettings.rating_year || '',
                 hero_description: flatSettings.hero_description || '',
                 stats_agencies: flatSettings.stats_agencies || '',
+                stats_agencies_label: flatSettings.stats_agencies_label || 'Агентств в рейтинге',
                 stats_articles: flatSettings.stats_articles || '',
+                stats_articles_label: flatSettings.stats_articles_label || 'Экспертных статей',
+                stats_year: flatSettings.stats_year || '',
+                stats_year_label: flatSettings.stats_year_label || 'Актуальные данные',
                 admin_email: flatSettings.admin_email || '',
                 contact_phone: flatSettings.contact_phone || '',
+                contact_email: flatSettings.contact_email || '',
+                contact_address: flatSettings.contact_address || '',
                 seo_title: flatSettings.seo_title || '',
                 seo_description: flatSettings.seo_description || '',
                 seo_keywords: flatSettings.seo_keywords || ''
