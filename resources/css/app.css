@@ -88,3 +88,15 @@ body {
     height: 1px;
     background: linear-gradient(90deg, transparent, var(--border-teal), transparent);
 }
+
+.hero h1 .dubai,
+.hero h1 span.dubai,
+.hero h1 span {
+    font-style: italic !important;
+    color: var(--teal-light) !important;
+}
+
+.hero h1 em {
+    font-style: italic !important;
+    color: var(--teal-light) !important;
+}

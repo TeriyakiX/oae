@@ -5,7 +5,7 @@
         <div class="hero-photo"></div>
         <div class="hero-content">
             <p class="hero-eyebrow">{{ settings.hero_eyebrow || 'Независимый гид по рынку недвижимости' }}</p>
-            <h1 v-html="settings.hero_title || 'Недвижимость<br><em>Дубая</em> — экспертный<br>обзор агентств'"></h1>
+            <h1 v-html="formatTitle(settings.hero_title || 'Недвижимость<br>Дубая — экспертный<br>обзор агентств')"></h1>
             <p class="hero-desc">{{ settings.hero_description || 'Полное руководство по ведущим агентствам недвижимости Дубая: рейтинги, отзывы, рекомендации и советы для покупателей и инвесторов.' }}</p>
             <div class="hero-buttons">
                 <a href="#agencies" class="hero-cta">{{ settings.hero_btn_text || 'Смотреть рейтинг агентств' }}</a>
@@ -36,6 +36,11 @@ const settings = ref({});
 
 const openModal = () => {
     window.dispatchEvent(new CustomEvent('open-lead-modal'));
+};
+
+const formatTitle = (text) => {
+    if (!text) return '';
+    return text.replace(/Дубая/g, '<span class="dubai">Дубая</span>');
 };
 
 const fetchSettings = async () => {
@@ -109,10 +114,7 @@ onMounted(() => {
     margin-bottom: 2rem;
     color: var(--sand);
 }
-.hero h1 em {
-    font-style: italic;
-    color: var(--teal-light);
-}
+
 .hero-desc {
     font-size: 1rem;
     color: rgba(245, 240, 232, 0.6);
